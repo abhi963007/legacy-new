@@ -11,6 +11,7 @@ gsap.registerPlugin(ScrollTrigger, CustomEase, SplitText);
 const breakPoint = 992;
 const durS = 0.4;
 const durM = 0.8;
+const AMEN_EXIT_VH = 0.4; // share of a viewport reserved for the final zoom/fade of the amenities section
 const durL = 1.2;
 const stagger = 0.1;
 const delayReveal = 0.3;
@@ -762,8 +763,17 @@ export function mountPageAnimations() {
   if (amenScrollArea) {
     const amenW = amenScrollArea.querySelector('.amen-w');
     const amenCms = amenScrollArea.querySelector('.amen-cms');
+    // The pinned screen first steps through every amenity tab (see "23b"), then zooms/fades out.
     gsap
-      .timeline({ scrollTrigger: { trigger: amenScrollArea, start: 'top top', end: 'bottom bottom', scrub: true } })
+      .timeline({
+        scrollTrigger: {
+          trigger: amenScrollArea,
+          start: () => `bottom-=${Math.round(window.innerHeight * AMEN_EXIT_VH)} bottom`,
+          end: 'bottom bottom',
+          scrub: true,
+          invalidateOnRefresh: true,
+        },
+      })
       .fromTo(amenCms, { scale: 1 }, { scale: 2, ease: 'In' })
       .fromTo(amenW, { opacity: 1 }, { opacity: 0, ease: 'In' }, '<');
   }
@@ -1576,6 +1586,40 @@ export function mountPageAnimations() {
       }, { signal });
     });
   });
+
+  // 23b. Amenities: scroll steps through each tab (Central Courtyard → … → High-rise Views) before the page moves on
+  (() => {
+    const area = document.querySelector('.amen-scroll-area');
+    const tabsEl = area && area.querySelector('[data-tabs]');
+    if (!tabsEl) return;
+    const triggers = [...tabsEl.querySelectorAll('[data-tab-trigger]')];
+    if (triggers.length < 2) return;
+    let target = 0;
+    let timer = null;
+    const activeIdx = () => Math.max(0, triggers.findIndex((t) => t.classList.contains('is-active')));
+    const settle = () => {
+      timer = null;
+      const cur = activeIdx();
+      if (cur === target) return;
+      // one step at a time; clicks are ignored while a transition is running, so keep retrying
+      triggers[cur + (target > cur ? 1 : -1)].click();
+      timer = setTimeout(settle, 250);
+    };
+    ScrollTrigger.create({
+      trigger: area,
+      start: 'top top',
+      end: () => `bottom-=${Math.round(window.innerHeight * AMEN_EXIT_VH)} bottom`,
+      invalidateOnRefresh: true,
+      onUpdate: (self) => {
+        const idx = Math.min(triggers.length - 1, Math.floor(self.progress * triggers.length));
+        if (idx !== target) {
+          target = idx;
+          if (!timer) settle();
+        }
+      },
+    });
+    cleanupFns.push(() => { if (timer) clearTimeout(timer); });
+  })();
 
   // 24. Hero Day/Night tabs
   const heroTabsEl = document.querySelector('[data-tabs-hero]');

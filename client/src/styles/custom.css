@@ -755,3 +755,6 @@ html,body,div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,a,abb
   .apart-type-slide_img { width: calc((var(--_special-units---1-cell-h) * 3 + var(--_special-units---grid-gap) * 2) * 0.82); }
   .apart-type-slide_img-w { align-items: center; }
 }
+
+/* Amenities: pinned screen stays until every tab has been shown (5 tabs × 0.8 viewport + exit zoom) */
+.amen-scroll-area { height: calc(var(--_special-units---100vh) * 5.4); }
