@@ -11,7 +11,12 @@ gsap.registerPlugin(ScrollTrigger, CustomEase, SplitText);
 const breakPoint = 992;
 const durS = 0.4;
 const durM = 0.8;
-const AMEN_EXIT_VH = 0.4; // share of a viewport reserved for the final zoom/fade of the amenities section
+// The next section (.interior-w) is pulled up over the end of the amenities area by this much (100vh + 50rem).
+// Tab stepping must finish before that overlap starts; the zoom/fade then runs while the next section rises.
+const amenOverlapPx = () => {
+  const el = document.querySelector('.amen-scroll-area + .section .interior-w');
+  return el ? Math.abs(parseFloat(getComputedStyle(el).marginTop)) || window.innerHeight : window.innerHeight;
+};
 const durL = 1.2;
 const stagger = 0.1;
 const delayReveal = 0.3;
@@ -768,7 +773,7 @@ export function mountPageAnimations() {
       .timeline({
         scrollTrigger: {
           trigger: amenScrollArea,
-          start: () => `bottom-=${Math.round(window.innerHeight * AMEN_EXIT_VH)} bottom`,
+          start: () => `bottom-=${Math.round(amenOverlapPx())} bottom`,
           end: 'bottom bottom',
           scrub: true,
           invalidateOnRefresh: true,
@@ -1608,10 +1613,10 @@ export function mountPageAnimations() {
     ScrollTrigger.create({
       trigger: area,
       start: 'top top',
-      end: () => `bottom-=${Math.round(window.innerHeight * AMEN_EXIT_VH)} bottom`,
+      end: () => `bottom-=${Math.round(amenOverlapPx())} bottom`,
       invalidateOnRefresh: true,
       onUpdate: (self) => {
-        const idx = Math.min(triggers.length - 1, Math.floor(self.progress * triggers.length));
+        const idx = Math.min(triggers.length - 1, Math.floor(self.progress * (triggers.length + 0.5)));
         if (idx !== target) {
           target = idx;
           if (!timer) settle();
