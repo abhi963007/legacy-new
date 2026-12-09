@@ -735,14 +735,15 @@ html,body,div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,a,abb
 .contact-s_map_pin { inset: calc(50% - var(--_units---u-8)) auto auto calc(50% - var(--_units---u-8)) !important; z-index: 2; }
 
 /* Interior section headline: "TWO CLUB / HOUSES" + "1 Lakh+ Sft" — smaller, tidier, script no longer buried in the caps */
-.interior-s_title .h1 { font-size: calc(var(--_fonts---h1--size) * 0.64); line-height: 0.95; white-space: nowrap; }
+.interior-s_title { margin-top: calc(var(--72px) * -1.4); }
+.interior-s_title .h1 { line-height: 0.95; white-space: nowrap; }
 .interior-s_title_a {
-  margin-top: calc(var(--16px) * 0.6);
+  margin-top: calc(var(--16px) * 0.9);
   margin-left: calc(var(--40px) * -0.4);
   padding-top: 0.2em;
   transform: rotate(-8deg);
 }
-.interior-s_title_a .a1 { font-size: calc(var(--_fonts---a1--size) * 0.62); margin-top: 0; margin-bottom: 0; }
+.interior-s_title_a .a1 { margin-top: 0; margin-bottom: 0; }
 @media (max-width: 767px) {
   .interior-s_title_a { margin-top: calc(var(--16px) * 0.6); margin-left: 0; }
 }
