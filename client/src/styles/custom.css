@@ -758,3 +758,18 @@ html,body,div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,a,abb
 
 /* Amenities: pinned screen stays until every tab has been shown (5 tabs ≈ 0.86 viewport each) — only then does the next section rise over it */
 .amen-scroll-area { height: calc(var(--_special-units---100vh) * 6.3 + 50rem); }
+
+/* Book-a-call modal (desktop): compact centre divider, wider form pulled toward the middle, tidy footer row */
+@media (min-width: 992px) {
+  .modal_cta_c { padding: var(--_units---u-48) var(--_units---u-64); }
+  .modal_cta_l { flex: 0 0 34%; }
+  .modal_cta_a .a2 { white-space: nowrap; }
+  .modal_cta_c_c { flex: 0 0 auto; padding: 0 clamp(1.5rem, 3vw, 3.5rem); }
+  .modal_cta_r { flex: 1; justify-content: flex-start; }
+  .modal_cta_form_c { width: 100%; max-width: calc(var(--_special-units---1-cell-h) * 3.6); }
+  .modal_cta_form_c .form_block_list { display: flex; flex-direction: column; gap: var(--_units---u-12); }
+  .modal_cta_form_c .input_field { height: var(--40px); }
+  .modal_cta_form_c .form_block_b { padding-top: var(--_units---u-32); align-items: flex-end; }
+  .modal_cta_form_c .form_block_legal { width: auto; max-width: 70%; }
+  .modal_cta_form_c .btn { flex: none; }
+}

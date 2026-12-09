@@ -286,7 +286,7 @@ export function BookCallModal() {
                             hover-btn=""
                             type="submit"
                             disabled={status === 'submitting'}
-                            style={{ background: 'transparent', border: 0, padding: 0, cursor: 'pointer' }}
+                            style={{ background: 'transparent', border: 0, cursor: 'pointer' }}
                           >
                             <div className="btn_label">
                               <div className="btn_label_text">
