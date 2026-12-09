@@ -748,3 +748,10 @@ html,body,div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,a,abb
 @media (max-width: 767px) {
   .interior-s_title_a { margin-top: calc(var(--16px) * 0.6); margin-left: 0; }
 }
+
+/* Typology slider (desktop): lift the photo so the big "2.5 BHK Residences" title sits fully below it, readable */
+@media (min-width: 992px) {
+  .apart-type-slide_img-w { transform: translateY(-9vh); }
+  .apart-type-slide_img { width: calc((var(--_special-units---1-cell-h) * 3 + var(--_special-units---grid-gap) * 2) * 0.82); }
+  .apart-type-slide_img-w { align-items: center; }
+}
