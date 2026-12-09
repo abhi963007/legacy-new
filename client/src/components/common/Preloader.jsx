@@ -72,7 +72,7 @@ export function Preloader() {
             alt=""
             className="img"
             loading="eager" decoding="async"
-            src="/assets/svg/6a2311bd477167bbc41c9c03_e22485744735d6f17214f25b6157e9b5_preloader_bg.svg"
+            src="/assets/svg/legacey-preloader-script.svg"
           />
         </div>
         <div className="preloader_bg_decor">
