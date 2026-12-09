@@ -149,12 +149,24 @@ export function ContactPage() {
 
                   <div className="contact-s_map" data-parallax="w" data-prevent-flicker="" data-scroll-reveal="ctn">
                     <div className="contact-s_map_c" data-parallax="img">
-                      <img
-                        alt=""
-                        className="img h-auto"
-                        loading="lazy" decoding="async"
-                        src="/assets/svg/6a258c1f74c3435f82f4f129_map_sales-office.svg"
-                      />
+                      <div className="contact-s_map_frame">
+                        <iframe
+                          title="Map: The Legacey by Ananda Homes, Manikonda, Hyderabad"
+                          src={SITE_META.siteLocation.mapEmbedUrl}
+                          loading="lazy"
+                          referrerPolicy="no-referrer-when-downgrade"
+                          tabIndex={-1}
+                        />
+                        <div className="contact-s_map_tint" />
+                        <a
+                          className="contact-s_map_link"
+                          href={SITE_META.siteLocation.mapUrl}
+                          target="_blank"
+                          rel="noreferrer"
+                        >
+                          Open in Google Maps ↗
+                        </a>
+                      </div>
                       <div className="contact-s_map_pin">
                         <div className="contact-s_map_pin_c theme_on-dark">
                           <div className="contact-s_map_pin_info">

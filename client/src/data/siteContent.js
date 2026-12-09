@@ -14,12 +14,15 @@ export const SITE_META = {
     label: 'Ananda Homes Office',
     address: 'Dev n Dev Layout, Plot No. 17 & 18, beside Allu Studios, Kokapet, Hyderabad 500075',
     hours: 'Daily 09:30 – 19:30',
-    mapUrl: 'https://maps.google.com/maps?q=the%20legacey%20by%20ananda%20homes%2C%20Manikonda%2C%20Hyderabad%2C%20Telangana%20500089',
+    mapUrl: 'https://www.google.com/maps/search/?api=1&query=Dev%20n%20Dev%20Layout%20Plot%20No.%2017%20%26%2018%20beside%20Allu%20Studios%20Kokapet%20Hyderabad%20500075',
   },
   siteLocation: {
     label: 'Project Site',
     address: 'Manikonda, Hyderabad, Telangana 500089',
-    mapUrl: 'https://maps.google.com/maps?q=the%20legacey%20by%20ananda%20homes%2C%20Manikonda%2C%20Hyderabad%2C%20Telangana%20500089',
+    // Project pin (Puppalguda / Neknampur Road, Manikonda) — confirm with the client before launch
+    coordinates: { lat: 17.3943112, lng: 78.3784479 },
+    mapUrl: 'https://www.google.com/maps/search/?api=1&query=17.3943112,78.3784479',
+    mapEmbedUrl: 'https://maps.google.com/maps?ll=17.3943112,78.3784479&z=16&t=m&hl=en&output=embed',
   },
   legal: [
     {
