@@ -75,18 +75,18 @@ export const BENEFITS_SLIDES = [
     description:
       'Dual clubhouses totaling 1 Lakh+ sft featuring gourmet dining spaces, top-tier fitness centers, banquet halls, indoor games and rejuvenating spa zones.',
     caption: '100+ premium amenities designed for every age',
-    image: '/assets/images/6a150bbc2a39862be04f2cd5_era-residence-terrace.webp',
+    image: '/assets/images/legacey-amen-clubhouse.webp',
     srcset:
-      '/assets/images/6a150bbc2a39862be04f2cd5_era-residence-terrace-p-500.webp 500w, /assets/images/6a150bbc2a39862be04f2cd5_era-residence-terrace-p-800.webp 800w, /assets/images/6a150bbc2a39862be04f2cd5_era-residence-terrace-p-1080.webp 1080w, /assets/images/6a150bbc2a39862be04f2cd5_era-residence-terrace-p-1600.webp 1600w, /assets/images/6a150bbc2a39862be04f2cd5_era-residence-terrace.webp 1920w',
+      '/assets/images/legacey-amen-clubhouse-p-500.webp 500w, /assets/images/legacey-amen-clubhouse-p-800.webp 800w, /assets/images/legacey-amen-clubhouse-p-1080.webp 1080w, /assets/images/legacey-amen-clubhouse-p-1600.webp 1600w, /assets/images/legacey-amen-clubhouse.webp 1920w',
   },
   {
     title: '18.1-Acre Haven',
     description:
       'The Legacey by Ananda Homes brings together 12 high-rise G+22 towers, a 3+ acre central courtyard and thoughtfully planned 2, 2.5 & 3 BHK residences.',
     caption: 'Where timeless elegance meets modern living',
-    image: '/assets/images/6a150cc2f810e37eec2ea963_era-residence-garden.webp',
+    image: '/assets/images/legacey-location-aerial.webp',
     srcset:
-      '/assets/images/6a150cc2f810e37eec2ea963_era-residence-garden-p-500.png 500w, /assets/images/6a150cc2f810e37eec2ea963_era-residence-garden-p-800.png 800w, /assets/images/6a150cc2f810e37eec2ea963_era-residence-garden.webp 1920w',
+      '/assets/images/legacey-location-aerial-p-500.webp 500w, /assets/images/legacey-location-aerial-p-800.webp 800w, /assets/images/legacey-location-aerial.webp 1920w',
   },
 ];
 
@@ -98,9 +98,9 @@ export const TYPOLOGY_SLIDES = [
     description: 'Spacious 2 BHK floor plans crafted for effortless everyday living, efficient kitchens and serene interiors.',
     ctaLabel: 'Explore 2 BHK',
     href: '/apartments?type=2-bhk',
-    image: '/assets/images/6a1514d7c27920c70252da1f_era-residence-ground-floor-basement.webp',
+    image: '/assets/images/legacey-amen-courtyard.webp',
     srcset:
-      '/assets/images/6a1514d7c27920c70252da1f_era-residence-ground-floor-basement-p-500.webp 500w, /assets/images/6a1514d7c27920c70252da1f_era-residence-ground-floor-basement-p-800.webp 800w, /assets/images/6a1514d7c27920c70252da1f_era-residence-ground-floor-basement-p-1080.webp 1080w, /assets/images/6a1514d7c27920c70252da1f_era-residence-ground-floor-basement-p-1600.webp 1600w, /assets/images/6a1514d7c27920c70252da1f_era-residence-ground-floor-basement.webp 1920w',
+      '/assets/images/legacey-amen-courtyard-p-500.webp 500w, /assets/images/legacey-amen-courtyard-p-800.webp 800w, /assets/images/legacey-amen-courtyard-p-1080.webp 1080w, /assets/images/legacey-amen-courtyard-p-1600.webp 1600w, /assets/images/legacey-amen-courtyard.webp 1920w',
   },
   {
     title: '2.5 BHK Residences',
@@ -110,9 +110,9 @@ export const TYPOLOGY_SLIDES = [
       'Versatile 2.5 BHK homes featuring a dedicated study room, bright living spaces and landscaped courtyard views.',
     ctaLabel: 'Explore 2.5 BHK',
     href: '/apartments?type=2-5-bhk',
-    image: '/assets/images/6a1575f46655e8c4e795ec64_era-residence-landscaping.webp',
+    image: '/assets/images/legacey-amen-pool.webp',
     srcset:
-      '/assets/images/6a1575f46655e8c4e795ec64_era-residence-landscaping-p-500.webp 500w, /assets/images/6a1575f46655e8c4e795ec64_era-residence-landscaping-p-800.webp 800w, /assets/images/6a1575f46655e8c4e795ec64_era-residence-landscaping-p-1080.webp 1080w, /assets/images/6a1575f46655e8c4e795ec64_era-residence-landscaping-p-1600.webp 1600w, /assets/images/6a1575f46655e8c4e795ec64_era-residence-landscaping.webp 1920w',
+      '/assets/images/legacey-amen-pool-p-500.webp 500w, /assets/images/legacey-amen-pool-p-800.webp 800w, /assets/images/legacey-amen-pool-p-1080.webp 1080w, /assets/images/legacey-amen-pool-p-1600.webp 1600w, /assets/images/legacey-amen-pool.webp 1920w',
   },
   {
     title: '3 BHK Residences',
@@ -122,9 +122,9 @@ export const TYPOLOGY_SLIDES = [
       'Expansive 3 BHK residences across G+22 towers with grand corner balconies, well-appointed bath suites and panoramic views.',
     ctaLabel: 'Explore 3 BHK',
     href: '/apartments?type=3-bhk',
-    image: '/assets/images/6a15153b797c328a9f2f5964_era-residence-terrace.webp',
+    image: '/assets/images/legacey-amen-towers.webp',
     srcset:
-      '/assets/images/6a15153b797c328a9f2f5964_era-residence-terrace-p-500.png 500w, /assets/images/6a15153b797c328a9f2f5964_era-residence-terrace-p-800.png 800w, /assets/images/6a15153b797c328a9f2f5964_era-residence-terrace-p-1080.png 1080w, /assets/images/6a15153b797c328a9f2f5964_era-residence-terrace.webp 1920w',
+      '/assets/images/legacey-amen-towers-p-500.webp 500w, /assets/images/legacey-amen-towers-p-800.webp 800w, /assets/images/legacey-amen-towers-p-1080.webp 1080w, /assets/images/legacey-amen-towers.webp 1920w',
   },
 ];
 
@@ -191,9 +191,9 @@ export const INTERIOR_GALLERY_SLIDES = [
       '/assets/images/6a150812aefa2e544369d4a6_img_cam_09-p-500.webp 500w, /assets/images/6a150812aefa2e544369d4a6_img_cam_09-p-800.webp 800w, /assets/images/6a150812aefa2e544369d4a6_img_cam_09-p-1080.webp 1080w, /assets/images/6a150812aefa2e544369d4a6_img_cam_09-p-1600.webp 1600w, /assets/images/6a150812aefa2e544369d4a6_img_cam_09.webp 1920w',
   },
   {
-    image: '/assets/images/6a1575180f248400b7124a46_era-residence-kitchen.webp',
+    image: '/assets/images/legacey-amen-spa.webp',
     srcset:
-      '/assets/images/6a1575180f248400b7124a46_era-residence-kitchen-p-500.webp 500w, /assets/images/6a1575180f248400b7124a46_era-residence-kitchen-p-800.webp 800w, /assets/images/6a1575180f248400b7124a46_era-residence-kitchen-p-1080.webp 1080w, /assets/images/6a1575180f248400b7124a46_era-residence-kitchen-p-1600.webp 1600w, /assets/images/6a1575180f248400b7124a46_era-residence-kitchen.webp 1920w',
+      '/assets/images/legacey-amen-spa-p-500.webp 500w, /assets/images/legacey-amen-spa-p-800.webp 800w, /assets/images/legacey-amen-spa-p-1080.webp 1080w, /assets/images/legacey-amen-spa-p-1600.webp 1600w, /assets/images/legacey-amen-spa.webp 1920w',
   },
 ];
 
@@ -241,6 +241,6 @@ export const INLINE_BENEFIT_CARDS = [
     title: 'Manikonda Connectivity',
     description:
       'Quick access via ORR to Gachibowli, HITEC City, Financial District, DPS, Oakridge School, AIG Hospitals and Inorbit Mall.',
-    image: '/assets/images/6a38473e1051ca440012729b_era-residence-ground-floor-2.webp',
+    image: '/assets/images/legacey-amen-towers.webp',
   },
 ];

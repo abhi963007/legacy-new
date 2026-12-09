@@ -44,6 +44,7 @@ export function ResidencesIntroSection() {
           <div className="flower apart-info" data-parallax="ctn-down">
             <video
               className="video"
+              preload="none"
               disablePictureInPicture
               loop
               muted

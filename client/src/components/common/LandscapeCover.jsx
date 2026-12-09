@@ -7,8 +7,8 @@ export function LandscapeCover() {
         <img
           alt=""
           className="img contain"
-          loading="eager"
-          src="/assets/svg/6a068da7ad91b057365bf967_landscape.svg"
+          loading="eager" decoding="async"
+          src="/assets/svg/6a068da7ad91b057365bf974_landscape.svg"
         />
       </div>
       <div className="landscape-cover_bg" />

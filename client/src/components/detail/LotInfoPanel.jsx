@@ -17,11 +17,11 @@ export function LotInfoPanel({ apartment }) {
               <div className="b-mob">
                 <div className="lot-s_media_layout_diagrams">
                   <div className="block-diagram">
-                    <img alt="" className="block-diagram_hilight" loading="eager" src={apartment.blockDiagramSvg} />
+                    <img alt="" className="block-diagram_hilight" loading="lazy" decoding="async" src={apartment.blockDiagramSvg} />
                     <img
                       alt=""
                       className="img"
-                      loading="eager"
+                      loading="lazy" decoding="async"
                       src="/assets/svg/6a249dc054dbb1a98ab052ea_blocks-diagram.svg"
                     />
                   </div>
@@ -50,7 +50,7 @@ export function LotInfoPanel({ apartment }) {
                     alt=""
                     className="img contain"
                     data-lightbox=""
-                    loading="eager"
+                    loading="lazy" decoding="async"
                     sizes="100vw"
                     src={apartment.floorplanImage}
                     srcSet={apartment.floorplanSrcset}
@@ -65,7 +65,7 @@ export function LotInfoPanel({ apartment }) {
                         alt=""
                         className="img _w-auto"
                         data-lightbox=""
-                        loading="eager"
+                        loading="lazy" decoding="async"
                         sizes="100vw"
                         src={item.src}
                         srcSet={item.srcset}

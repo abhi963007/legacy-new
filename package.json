@@ -1,15 +1,12 @@
 {
-  "name": "era-residence-clone",
+  "name": "the-legacey",
   "version": "1.0.0",
   "private": true,
-  "description": "Component-wise React + Node.js clone of ERA Residence",
+  "description": "The Legacey by Ananda Homes \u2014 static React website",
   "scripts": {
-    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
-    "dev": "concurrently -n SERVER,CLIENT -c blue,green \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "install:all": "npm --prefix client install",
+    "dev": "npm --prefix client run dev",
     "build": "npm --prefix client run build",
-    "start": "npm --prefix server start"
-  },
-  "devDependencies": {
-    "concurrently": "^9.1.2"
+    "preview": "npm --prefix client run preview"
   }
 }

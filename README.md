@@ -1,6 +1,6 @@
 # The Legacey by Ananda Homes — Web Application
 
-A component-wise **React + Vite + Node.js (Express)** web application for **The Legacey by Ananda Homes** (Manikonda, Hyderabad · RERA No: `P02400008615`), pairing editorial copy, 2 / 2.5 / 3 BHK unit data, and custom architectural visuals with a scroll-choreographed animation engine built on **GSAP**, **Lenis**, **Swiper**, and **Lottie**.
+A component-wise static **React + Vite** website for **The Legacey by Ananda Homes** (Manikonda, Hyderabad · RERA No: `P02400008615`), pairing editorial copy, 2 / 2.5 / 3 BHK unit data, and custom architectural visuals with a scroll-choreographed animation engine built on **GSAP**, **Lenis**, **Swiper**, and **Lottie**.
 
 ---
 
@@ -11,8 +11,8 @@ A component-wise **React + Vite + Node.js (Express)** web application for **The 
 | **Frontend** | React 19, React Router v7, Vite 6 |
 | **Animations** | GSAP 3.15 (`ScrollTrigger`, `SplitText`, `CustomEase`), Lenis 1.3, Swiper 11, Lottie Web 5.12 |
 | **Styling** | Modular CSS (`fonts.css`, `webflow.css`, `custom.css`) with theme-switching containers (`light`, `color`, `dark`) |
-| **Backend** | Node.js (ESM), Express 4, CORS, JSON file-backed inventory & inquiry storage |
-| **Dev Tooling** | `concurrently` (parallel Vite dev server + `node --watch` backend) |
+| **Hosting** | 100% static build (`client/dist`) — Netlify, Vercel, Cloudflare Pages, GitHub Pages, any CDN. No backend |
+| **Enquiries** | Optional static form service (Formspree / Web3Forms) via env vars; otherwise the form opens WhatsApp with the lead prefilled |
 
 ---
 
@@ -20,17 +20,12 @@ A component-wise **React + Vite + Node.js (Express)** web application for **The 
 
 ```mermaid
 flowchart LR
-  User["Browser Client"] -->|":5173 (dev) / :3001 (prod)"| Router["React Router v7 SPA"]
+  User["Browser"] --> CDN["Static host / CDN (client/dist)"]
+  CDN --> Router["React Router v7 SPA"]
   Router --> Pages["Pages (Home, Apartments, Detail, Contact, ComingSoon)"]
   Pages --> Anim["eraEngine.js (GSAP + Lenis + Swiper + Lottie)"]
-  Pages --> StaticData["client/src/data/siteContent.js & apartments.json"]
-  Router -->|"/api/* (Vite proxy in dev)"| Express["Express Server (:3001)"]
-  Express --> Health["GET /api/health"]
-  Express --> AptRoute["GET /api/apartments & /:id"]
-  Express --> InqRoute["GET & POST /api/inquiries"]
-  AptRoute --> AptJson["server/data/apartments.json"]
-  InqRoute --> InqJson["server/data/inquiries.json"]
-  Express -->|"Static fallback (prod)"| Dist["client/dist/"]
+  Pages --> StaticData["src/data/siteContent.js & apartments.json"]
+  Pages -->|"enquiry form"| Form["Form service (optional) or WhatsApp deep link"]
 ```
 
 ### Runtime Lifecycle
@@ -38,11 +33,9 @@ flowchart LR
 1. **Bootstrap & Preloader ([App.jsx](client/src/App.jsx))**:
    - Initializes global smooth scrolling via `initGlobalLenis()` and runs the arch-reveal preloader (`runPreloader()`) once on first load.
    - On every route transition (`location.pathname`), `requestAnimationFrame` mounts `mountPageAnimations()` and returns an `AbortController`-backed cleanup callback so `ScrollTrigger`, `Lenis`, `Swiper`, `Lottie`, timers, and listeners are cleanly torn down before the next page mounts.
-2. **Inventory & Inquiry Flow**:
-   - `ApartmentsPage` initializes from bundled `client/src/data/apartments.json` for instant rendering and syncs with `GET /api/apartments` (`server/data/apartments.json`).
-   - `BookCallModal` validates inputs (`name`, `email`, `phone`, optional `message`) + UTM parameters and submits via `POST /api/inquiries`, persisted to `server/data/inquiries.json`.
-3. **Production Serving ([server/index.js](server/index.js))**:
-   - Serves `/api/*` endpoints and falls back to `client/dist/index.html` for all non-API routes when `client/dist/` exists.
+2. **Inventory & Enquiries**:
+   - `ApartmentsPage` renders from the bundled `client/src/data/apartments.json` (no network calls).
+   - `BookCallModal` validates inputs + UTM parameters, then posts to the configured form service or opens WhatsApp with the lead prefilled.
 
 ---
 
@@ -50,12 +43,12 @@ flowchart LR
 
 ```text
 legacy/
-├── package.json                          # Root scripts (install:all, dev, build, start)
+├── package.json                          # Root scripts (install:all, dev, build, preview)
 ├── .gitignore                            # Ignores node_modules/, client/dist/, .env, logs
 ├── README.md
 ├── client/
 │   ├── index.html                        # Entry HTML & Open Graph / SEO metadata
-│   ├── vite.config.js                    # Port 5173 + /api -> http://localhost:3001 proxy
+│   ├── vite.config.js                    # Dev port 5173 + SEO plugin (sitemap, robots, site URL)
 │   ├── package.json
 │   ├── public/assets/
 │   │   ├── docs/                         # Unit & legal PDF assets
@@ -93,15 +86,6 @@ legacy/
 │           │                             # ArchitectureScrollSection, OtherAccordionSection, FloatingTips
 │           ├── apartments/               # ApartmentsFilterBar, ApartmentCard, BenefitInlineCard
 │           └── detail/                   # LotInfoPanel, LotMediaGallery, SimilarOptionsSection
-└── server/
-    ├── index.js                          # Express server (:3001), CORS & SPA static handler
-    ├── package.json
-    ├── data/
-    │   ├── apartments.json               # Server-side 25-unit dataset
-    │   └── inquiries.json                # Persisted appointment/callback submissions
-    └── routes/
-        ├── apartments.js                 # Query filtering (type, bed) & sorting (relevant, area)
-        └── inquiries.js                  # Request validation & JSON persistence
 ```
 
 ---
@@ -128,41 +112,31 @@ legacy/
 
 ---
 
-## API Reference (`server/`)
-
-| Method | Endpoint | Description |
-| --- | --- | --- |
-| `GET` | `/api/health` | Health check returning `{ "status": "ok", "service": "the-legacey-api" }` |
-| `GET` | `/api/apartments` | Lists apartments with optional query params: `type`, `bed`, `sort` (`relevant` \| `area`), `order` (`asc` \| `desc`) |
-| `GET` | `/api/apartments/:id` | Returns `{ apartment, similar }` for a given unit ID (`404` if missing) |
-| `GET` | `/api/inquiries` | Returns `{ count, inquiries }` from `server/data/inquiries.json` |
-| `POST` | `/api/inquiries` | Validates `name`, `email`, `phone` (+ optional `message`, UTM metadata) and saves entry (`201`) |
-
----
-
 ## Getting Started
 
-### Prerequisites
-- Node.js 18+ and npm
-
-### Installation
 ```bash
 npm run install:all
+npm run dev        # http://localhost:5173
+npm run build      # client build + static pre-render of all 28 pages -> client/dist
+npm run preview
 ```
 
-### Development Mode (Frontend `:5173` + Backend `:3001`)
-```bash
-npm run dev
-```
+### Deploying (static)
+1. Copy `client/.env.example` to `client/.env` and set `VITE_SITE_URL` to the live domain (used for canonical, Open Graph and `sitemap.xml`).
+2. Optional: set `VITE_FORM_ENDPOINT` (+ `VITE_FORM_ACCESS_KEY` for Web3Forms) so enquiries are emailed to the sales team. Without it the form opens WhatsApp with the details prefilled.
+3. Build command `npm run build`, publish directory `client/dist`, base directory `client` if the host asks. `_redirects` / `_headers` (Netlify, Cloudflare Pages) and `vercel.json` provide the SPA fallback and long-term caching.
 
-### Production Build & Start
-```bash
-npm run build
-npm start
-```
-The Express server listens on `process.env.PORT || 3001` and serves both the `/api/*` endpoints and the compiled bundle in `client/dist/`.
+### Marketing / SEO
+**Pre-rendering (SSG):** `npm run build` renders every route (home, listing, contact and all 25 unit pages) to its own HTML file with page-specific title, description, canonical and Open Graph tags (`scripts/prerender.mjs`, `src/entry-server.jsx`); the browser then hydrates it. Use `npm run build:spa` for a plain client-only build. Note: `vite preview` does not serve the per-page files — test with a real static server or after deploying.
 
----
+`index.html` ships Open Graph + Twitter cards (1200×630 `og-image.jpg`), canonical URL and `ApartmentComplex` JSON-LD; each route sets its own `<title>`; the build emits `sitemap.xml` (home, listing, contact, all 25 units) and `robots.txt`. Apartment data is bundled in `client/src/data/apartments.json`.
+
+## Performance Notes
+
+- Images are `loading="lazy" decoding="async"` except the hero/preloader; videos use `preload="none"` and are played/paused by ScrollTrigger.
+- Snap-scroll only fires after Lenis inertia has fully settled; resize handlers ignore height-only (mobile toolbar) changes; ScrollTrigger refreshes once after lazy images load.
+- Routes are code-split, vendor libs are split into cacheable chunks and `lottie-web` loads on demand.
+- Flower videos are 640px / 15fps VP9 with alpha (Safari uses the HEVC `.mov` fallback).
 
 ## Visual Assets & Data Notes
 - Custom WebP asset sets (`500w`–`1920w`) for the Hero Day/Night crossfade, Location Aerial view, Quote, Architecture, Amenities tabs, and CTA live in `client/public/assets/images/legacey-*.webp`.

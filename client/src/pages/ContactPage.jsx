@@ -152,7 +152,7 @@ export function ContactPage() {
                       <img
                         alt=""
                         className="img h-auto"
-                        loading="eager"
+                        loading="lazy" decoding="async"
                         src="/assets/svg/6a258c1f74c3435f82f4f129_map_sales-office.svg"
                       />
                       <div className="contact-s_map_pin">

@@ -55,21 +55,31 @@ export function BookCallModal() {
     setStatus('submitting');
     setErrorMsg('');
     try {
-      const res = await fetch('/api/inquiries', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          name,
-          email,
-          phone,
-          message,
-          privacyAccepted: true,
-          ...utm,
-        }),
-      });
-      const data = await res.json();
-      if (!res.ok || !data.ok) {
-        throw new Error(data.error || 'Submission failed');
+      const payload = { name, email, phone, message, privacyAccepted: true, ...utm };
+      const endpoint = import.meta.env.VITE_FORM_ENDPOINT;
+      if (endpoint) {
+        // Static form service (Formspree / Web3Forms / Getform ...): no backend needed
+        const res = await fetch(endpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({
+            ...payload,
+            access_key: import.meta.env.VITE_FORM_ACCESS_KEY || undefined,
+            subject: 'New enquiry — The Legacey by Ananda Homes',
+          }),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok || data.success === false) throw new Error(data.message || 'Submission failed');
+      } else {
+        // No form service configured: hand the lead straight to the sales team on WhatsApp
+        const text = [
+          'Hello, I am interested in The Legacey by Ananda Homes.',
+          `Name: ${name.trim()}`,
+          `Phone: ${phone.trim()}`,
+          `Email: ${email.trim()}`,
+          message.trim() && `Message: ${message.trim()}`,
+        ].filter(Boolean).join('\n');
+        window.open(`${SITE_META.whatsappHref}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
       }
       setStatus('success');
     } catch (err) {

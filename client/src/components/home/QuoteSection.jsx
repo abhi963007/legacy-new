@@ -47,7 +47,7 @@ export function QuoteSection() {
                 alt="The Legacey modern clubhouse and illuminated poolside lounge in Manikonda."
                 className="img h-auto quote-w_bg_img"
                 data-parallax="img-out"
-                loading="eager"
+                loading="lazy" decoding="async"
                 sizes="(max-width: 1920px) 100vw, 1920px"
                 src="/assets/images/legacey-quote-bg.webp"
                 srcSet="/assets/images/legacey-quote-bg-p-500.webp 500w, /assets/images/legacey-quote-bg-p-800.webp 800w, /assets/images/legacey-quote-bg-p-1080.webp 1080w, /assets/images/legacey-quote-bg-p-1600.webp 1600w, /assets/images/legacey-quote-bg.webp 1920w"

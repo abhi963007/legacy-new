@@ -54,6 +54,7 @@ export function ConceptHorizontalSection() {
                 <div className="flower loc-info" data-parallax="ctn-down">
                   <video
                     className="video"
+                    preload="none"
                     disablePictureInPicture
                     loop
                     muted
@@ -89,10 +90,10 @@ export function ConceptHorizontalSection() {
                         <img
                           alt="Sunlit modern terrace with cushioned sofas, wooden tables, climbing plants, and ocean view under clear sky."
                           className="img"
-                          loading="eager"
+                          loading="lazy" decoding="async"
                           sizes="(max-width: 1920px) 100vw, 1920px"
-                          src="/assets/images/6a15723f346e4b3a6c0af26a_era-residence-terrace.webp"
-                          srcSet="/assets/images/6a15723f346e4b3a6c0af26a_era-residence-terrace-p-500.png 500w, /assets/images/6a15723f346e4b3a6c0af26a_era-residence-terrace-p-800.png 800w, /assets/images/6a15723f346e4b3a6c0af26a_era-residence-terrace-p-1080.png 1080w, /assets/images/6a15723f346e4b3a6c0af26a_era-residence-terrace-p-1600.png 1600w, /assets/images/6a15723f346e4b3a6c0af26a_era-residence-terrace.webp 1920w"
+                          src="/assets/images/legacey-amen-clubhouse.webp"
+                          srcSet="/assets/images/legacey-amen-clubhouse-p-500.webp 500w, /assets/images/legacey-amen-clubhouse-p-800.webp 800w, /assets/images/legacey-amen-clubhouse-p-1080.webp 1080w, /assets/images/legacey-amen-clubhouse-p-1600.webp 1600w, /assets/images/legacey-amen-clubhouse.webp 1920w"
                         />
                       </div>
                     </div>
@@ -116,6 +117,7 @@ export function ConceptHorizontalSection() {
                 <div className="flower loc-intro">
                   <video
                     className="video"
+                    preload="none"
                     disablePictureInPicture
                     loop
                     muted
@@ -159,14 +161,14 @@ export function ConceptHorizontalSection() {
                           <img
                             alt=""
                             className="img loc-path"
-                            loading="eager"
+                            loading="lazy" decoding="async"
                             src="/assets/svg/6a51975c584436cfdd9e2406_loc_path.svg"
                           />
                           <img
                             alt=""
                             className="img h-auto"
                             data-scroll-reveal="ctn"
-                            loading="eager"
+                            loading="lazy" decoding="async"
                             src="/assets/svg/6a51975cc959ee1e44045b0e_loc_path_labels.svg"
                           />
                         </div>
@@ -179,6 +181,7 @@ export function ConceptHorizontalSection() {
                   <div className="flower loc-path">
                     <video
                       className="video"
+                      preload="none"
                       disablePictureInPicture
                       loop
                       muted

@@ -40,7 +40,7 @@ export function CtaSection() {
                 alt="The Legacey G+22 towers, shaded pergola walkways and landscaped courtyard against a blue sky."
                 className="img-p"
                 data-parallax="img"
-                loading="eager"
+                loading="lazy" decoding="async"
                 sizes="(max-width: 1920px) 100vw, 1920px"
                 src="/assets/images/legacey-cta-bg.webp"
                 srcSet="/assets/images/legacey-cta-bg-p-500.webp 500w, /assets/images/legacey-cta-bg-p-800.webp 800w, /assets/images/legacey-cta-bg-p-1080.webp 1080w, /assets/images/legacey-cta-bg-p-1600.webp 1600w, /assets/images/legacey-cta-bg.webp 1920w"

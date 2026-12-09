@@ -46,7 +46,7 @@ export function AmenitiesScrollSection() {
                                     alt=""
                                     className="img-p"
                                     data-parallax="img-in"
-                                    loading="eager"
+                                    loading="lazy" decoding="async"
                                     sizes="100vw"
                                     src={tab.image}
                                     srcSet={tab.srcset}

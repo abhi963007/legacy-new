@@ -28,7 +28,7 @@ export function LightboxModal() {
           </div>
 
           <div className="modal_lightbox_content" data-lightbox-content="">
-            <img alt="" className="img modal_lightbox_img" data-lightbox-img="" loading="lazy" src="" />
+            <img alt="" className="img modal_lightbox_img" data-lightbox-img="" loading="lazy" />
           </div>
 
           <div className="modal_lightbox_pag">

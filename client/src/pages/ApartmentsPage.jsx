@@ -16,7 +16,7 @@ import { BenefitInlineCard } from '../components/apartments/BenefitInlineCard.js
 
 export function ApartmentsPage() {
   const [searchParams, setSearchParams] = useSearchParams();
-  const [apartments, setApartments] = useState(allApartmentsData);
+  const apartments = allApartmentsData;
   const [typeFilter, setTypeFilter] = useState(() => searchParams.get('type') || '*');
   const [bedFilter, setBedFilter] = useState(() => searchParams.get('bed') || '*');
   const [sortKey, setSortKey] = useState('relevant');
@@ -25,22 +25,6 @@ export function ApartmentsPage() {
 
   const listRef = useRef(null);
   const countRef = useRef(displayCount);
-
-  // Sync apartment inventory with Node.js API
-  useEffect(() => {
-    let active = true;
-    fetch('/api/apartments')
-      .then((r) => (r.ok ? r.json() : null))
-      .then((data) => {
-        if (active && data?.apartments?.length) {
-          setApartments(data.apartments);
-        }
-      })
-      .catch(() => {});
-    return () => {
-      active = false;
-    };
-  }, []);
 
   // Keep state in sync if URL search params change externally (e.g. from Typology slider links)
   useEffect(() => {
@@ -289,6 +273,7 @@ export function ApartmentsPage() {
             <div className="flower apart" data-parallax="ctn-down" data-video-playpause="">
               <video
                 className="video"
+                preload="none"
                 disablePictureInPicture
                 loop
                 muted

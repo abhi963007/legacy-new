@@ -32,16 +32,16 @@
     "floorplanSrcset": "/assets/images/6a345dcc4aeb3252978ee66c_6a345c764aeb3252978e8751_11-p-500.webp 500w, /assets/images/6a345dcc4aeb3252978ee66c_6a345c764aeb3252978e8751_11-p-800.webp 800w, /assets/images/6a345dcc4aeb3252978ee66c_6a345c764aeb3252978e8751_11-p-1080.webp 1080w, /assets/images/6a345dcc4aeb3252978ee66c_6a345c764aeb3252978e8751_11-p-1600.webp 1600w, /assets/images/6a345dcc4aeb3252978ee66c_6a345c764aeb3252978e8751_11-p-2000.webp 2000w, /assets/images/6a345dcc4aeb3252978ee66c_6a345c764aeb3252978e8751_11.webp 2350w",
     "gallery": [
       {
-        "src": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp",
-        "srcset": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-500.webp 500w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-800.webp 800w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1080.webp 1080w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1600.webp 1600w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp 1920w"
+        "src": "/assets/images/legacey-amen-spa.webp",
+        "srcset": "/assets/images/legacey-amen-spa-p-500.webp 500w, /assets/images/legacey-amen-spa-p-800.webp 800w, /assets/images/legacey-amen-spa-p-1080.webp 1080w, /assets/images/legacey-amen-spa-p-1600.webp 1600w, /assets/images/legacey-amen-spa.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp",
-        "srcset": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-500.webp 500w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-800.webp 800w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1080.webp 1080w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1600.webp 1600w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp 1920w"
+        "src": "/assets/images/legacey-amen-courtyard.webp",
+        "srcset": "/assets/images/legacey-amen-courtyard-p-500.webp 500w, /assets/images/legacey-amen-courtyard-p-800.webp 800w, /assets/images/legacey-amen-courtyard-p-1080.webp 1080w, /assets/images/legacey-amen-courtyard-p-1600.webp 1600w, /assets/images/legacey-amen-courtyard.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp",
-        "srcset": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-500.webp 500w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-800.webp 800w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1080.webp 1080w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1600.webp 1600w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp 1920w"
+        "src": "/assets/images/legacey-amen-clubhouse.webp",
+        "srcset": "/assets/images/legacey-amen-clubhouse-p-500.webp 500w, /assets/images/legacey-amen-clubhouse-p-800.webp 800w, /assets/images/legacey-amen-clubhouse-p-1080.webp 1080w, /assets/images/legacey-amen-clubhouse-p-1600.webp 1600w, /assets/images/legacey-amen-clubhouse.webp 1920w"
       }
     ],
     "pdfUrl": "/assets/docs/6a3526a9f0bb965967883ea1_011apt_compressed.pdf",
@@ -86,16 +86,16 @@
     "floorplanSrcset": "/assets/images/6a345dd6f7eed0819955b9b1_6a345c762f8a29dd9c9b38d7_12-p-500.webp 500w, /assets/images/6a345dd6f7eed0819955b9b1_6a345c762f8a29dd9c9b38d7_12-p-800.webp 800w, /assets/images/6a345dd6f7eed0819955b9b1_6a345c762f8a29dd9c9b38d7_12-p-1080.webp 1080w, /assets/images/6a345dd6f7eed0819955b9b1_6a345c762f8a29dd9c9b38d7_12-p-1600.webp 1600w, /assets/images/6a345dd6f7eed0819955b9b1_6a345c762f8a29dd9c9b38d7_12-p-2000.webp 2000w, /assets/images/6a345dd6f7eed0819955b9b1_6a345c762f8a29dd9c9b38d7_12.webp 2350w",
     "gallery": [
       {
-        "src": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp",
-        "srcset": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-500.webp 500w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-800.webp 800w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1080.webp 1080w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1600.webp 1600w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp 1920w"
+        "src": "/assets/images/legacey-amen-spa.webp",
+        "srcset": "/assets/images/legacey-amen-spa-p-500.webp 500w, /assets/images/legacey-amen-spa-p-800.webp 800w, /assets/images/legacey-amen-spa-p-1080.webp 1080w, /assets/images/legacey-amen-spa-p-1600.webp 1600w, /assets/images/legacey-amen-spa.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp",
-        "srcset": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-500.webp 500w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-800.webp 800w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1080.webp 1080w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1600.webp 1600w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp 1920w"
+        "src": "/assets/images/legacey-amen-courtyard.webp",
+        "srcset": "/assets/images/legacey-amen-courtyard-p-500.webp 500w, /assets/images/legacey-amen-courtyard-p-800.webp 800w, /assets/images/legacey-amen-courtyard-p-1080.webp 1080w, /assets/images/legacey-amen-courtyard-p-1600.webp 1600w, /assets/images/legacey-amen-courtyard.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp",
-        "srcset": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-500.webp 500w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-800.webp 800w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1080.webp 1080w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1600.webp 1600w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp 1920w"
+        "src": "/assets/images/legacey-amen-clubhouse.webp",
+        "srcset": "/assets/images/legacey-amen-clubhouse-p-500.webp 500w, /assets/images/legacey-amen-clubhouse-p-800.webp 800w, /assets/images/legacey-amen-clubhouse-p-1080.webp 1080w, /assets/images/legacey-amen-clubhouse-p-1600.webp 1600w, /assets/images/legacey-amen-clubhouse.webp 1920w"
       }
     ],
     "pdfUrl": "/assets/docs/6a3526b31c1ec9d9ae5fd224_012apt_compressed.pdf",
@@ -140,16 +140,16 @@
     "floorplanSrcset": "/assets/images/6a345de013d19bbf6d51e69a_6a345c7619f7f97bbc89d475_31-p-500.webp 500w, /assets/images/6a345de013d19bbf6d51e69a_6a345c7619f7f97bbc89d475_31-p-800.webp 800w, /assets/images/6a345de013d19bbf6d51e69a_6a345c7619f7f97bbc89d475_31-p-1080.webp 1080w, /assets/images/6a345de013d19bbf6d51e69a_6a345c7619f7f97bbc89d475_31-p-1600.webp 1600w, /assets/images/6a345de013d19bbf6d51e69a_6a345c7619f7f97bbc89d475_31-p-2000.webp 2000w, /assets/images/6a345de013d19bbf6d51e69a_6a345c7619f7f97bbc89d475_31.webp 2350w",
     "gallery": [
       {
-        "src": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp",
-        "srcset": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-500.webp 500w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-800.webp 800w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1080.webp 1080w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1600.webp 1600w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp 1920w"
+        "src": "/assets/images/legacey-amen-spa.webp",
+        "srcset": "/assets/images/legacey-amen-spa-p-500.webp 500w, /assets/images/legacey-amen-spa-p-800.webp 800w, /assets/images/legacey-amen-spa-p-1080.webp 1080w, /assets/images/legacey-amen-spa-p-1600.webp 1600w, /assets/images/legacey-amen-spa.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp",
-        "srcset": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-500.webp 500w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-800.webp 800w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1080.webp 1080w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1600.webp 1600w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp 1920w"
+        "src": "/assets/images/legacey-amen-courtyard.webp",
+        "srcset": "/assets/images/legacey-amen-courtyard-p-500.webp 500w, /assets/images/legacey-amen-courtyard-p-800.webp 800w, /assets/images/legacey-amen-courtyard-p-1080.webp 1080w, /assets/images/legacey-amen-courtyard-p-1600.webp 1600w, /assets/images/legacey-amen-courtyard.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp",
-        "srcset": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-500.webp 500w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-800.webp 800w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1080.webp 1080w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1600.webp 1600w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp 1920w"
+        "src": "/assets/images/legacey-amen-clubhouse.webp",
+        "srcset": "/assets/images/legacey-amen-clubhouse-p-500.webp 500w, /assets/images/legacey-amen-clubhouse-p-800.webp 800w, /assets/images/legacey-amen-clubhouse-p-1080.webp 1080w, /assets/images/legacey-amen-clubhouse-p-1600.webp 1600w, /assets/images/legacey-amen-clubhouse.webp 1920w"
       }
     ],
     "pdfUrl": "/assets/docs/6a3526bf7f19ea8c0300bf0a_031apt_compressed.pdf",
@@ -194,16 +194,16 @@
     "floorplanSrcset": "/assets/images/6a345dedc369de219bae7b17_6a345c76c1fcff139914bf10_32-p-500.webp 500w, /assets/images/6a345dedc369de219bae7b17_6a345c76c1fcff139914bf10_32-p-800.webp 800w, /assets/images/6a345dedc369de219bae7b17_6a345c76c1fcff139914bf10_32-p-1080.webp 1080w, /assets/images/6a345dedc369de219bae7b17_6a345c76c1fcff139914bf10_32-p-1600.webp 1600w, /assets/images/6a345dedc369de219bae7b17_6a345c76c1fcff139914bf10_32-p-2000.webp 2000w, /assets/images/6a345dedc369de219bae7b17_6a345c76c1fcff139914bf10_32.webp 2350w",
     "gallery": [
       {
-        "src": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp",
-        "srcset": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-500.webp 500w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-800.webp 800w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1080.webp 1080w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1600.webp 1600w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp 1920w"
+        "src": "/assets/images/legacey-amen-spa.webp",
+        "srcset": "/assets/images/legacey-amen-spa-p-500.webp 500w, /assets/images/legacey-amen-spa-p-800.webp 800w, /assets/images/legacey-amen-spa-p-1080.webp 1080w, /assets/images/legacey-amen-spa-p-1600.webp 1600w, /assets/images/legacey-amen-spa.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp",
-        "srcset": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-500.webp 500w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-800.webp 800w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1080.webp 1080w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1600.webp 1600w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp 1920w"
+        "src": "/assets/images/legacey-amen-courtyard.webp",
+        "srcset": "/assets/images/legacey-amen-courtyard-p-500.webp 500w, /assets/images/legacey-amen-courtyard-p-800.webp 800w, /assets/images/legacey-amen-courtyard-p-1080.webp 1080w, /assets/images/legacey-amen-courtyard-p-1600.webp 1600w, /assets/images/legacey-amen-courtyard.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp",
-        "srcset": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-500.webp 500w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-800.webp 800w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1080.webp 1080w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1600.webp 1600w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp 1920w"
+        "src": "/assets/images/legacey-amen-clubhouse.webp",
+        "srcset": "/assets/images/legacey-amen-clubhouse-p-500.webp 500w, /assets/images/legacey-amen-clubhouse-p-800.webp 800w, /assets/images/legacey-amen-clubhouse-p-1080.webp 1080w, /assets/images/legacey-amen-clubhouse-p-1600.webp 1600w, /assets/images/legacey-amen-clubhouse.webp 1920w"
       }
     ],
     "pdfUrl": "/assets/docs/6a3526cae16a19b5fba5606d_032apt_compressed.pdf",
@@ -248,16 +248,16 @@
     "floorplanSrcset": "/assets/images/6a345df71705fd78aaaff79b_6a345c7622a1a12b6817e697_33-p-500.webp 500w, /assets/images/6a345df71705fd78aaaff79b_6a345c7622a1a12b6817e697_33-p-800.webp 800w, /assets/images/6a345df71705fd78aaaff79b_6a345c7622a1a12b6817e697_33-p-1080.webp 1080w, /assets/images/6a345df71705fd78aaaff79b_6a345c7622a1a12b6817e697_33-p-1600.webp 1600w, /assets/images/6a345df71705fd78aaaff79b_6a345c7622a1a12b6817e697_33-p-2000.webp 2000w, /assets/images/6a345df71705fd78aaaff79b_6a345c7622a1a12b6817e697_33.webp 2350w",
     "gallery": [
       {
-        "src": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp",
-        "srcset": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-500.webp 500w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-800.webp 800w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1080.webp 1080w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1600.webp 1600w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp 1920w"
+        "src": "/assets/images/legacey-amen-spa.webp",
+        "srcset": "/assets/images/legacey-amen-spa-p-500.webp 500w, /assets/images/legacey-amen-spa-p-800.webp 800w, /assets/images/legacey-amen-spa-p-1080.webp 1080w, /assets/images/legacey-amen-spa-p-1600.webp 1600w, /assets/images/legacey-amen-spa.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp",
-        "srcset": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-500.webp 500w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-800.webp 800w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1080.webp 1080w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1600.webp 1600w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp 1920w"
+        "src": "/assets/images/legacey-amen-courtyard.webp",
+        "srcset": "/assets/images/legacey-amen-courtyard-p-500.webp 500w, /assets/images/legacey-amen-courtyard-p-800.webp 800w, /assets/images/legacey-amen-courtyard-p-1080.webp 1080w, /assets/images/legacey-amen-courtyard-p-1600.webp 1600w, /assets/images/legacey-amen-courtyard.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp",
-        "srcset": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-500.webp 500w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-800.webp 800w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1080.webp 1080w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1600.webp 1600w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp 1920w"
+        "src": "/assets/images/legacey-amen-clubhouse.webp",
+        "srcset": "/assets/images/legacey-amen-clubhouse-p-500.webp 500w, /assets/images/legacey-amen-clubhouse-p-800.webp 800w, /assets/images/legacey-amen-clubhouse-p-1080.webp 1080w, /assets/images/legacey-amen-clubhouse-p-1600.webp 1600w, /assets/images/legacey-amen-clubhouse.webp 1920w"
       }
     ],
     "pdfUrl": "/assets/docs/6a3526d68691881407dea8a7_033apt_compressed.pdf",
@@ -302,16 +302,16 @@
     "floorplanSrcset": "/assets/images/6a345e0044b8416906f493e0_6a345c761bb0eb457f544c19_34-p-500.webp 500w, /assets/images/6a345e0044b8416906f493e0_6a345c761bb0eb457f544c19_34-p-800.webp 800w, /assets/images/6a345e0044b8416906f493e0_6a345c761bb0eb457f544c19_34-p-1080.webp 1080w, /assets/images/6a345e0044b8416906f493e0_6a345c761bb0eb457f544c19_34-p-1600.webp 1600w, /assets/images/6a345e0044b8416906f493e0_6a345c761bb0eb457f544c19_34-p-2000.webp 2000w, /assets/images/6a345e0044b8416906f493e0_6a345c761bb0eb457f544c19_34.webp 2350w",
     "gallery": [
       {
-        "src": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp",
-        "srcset": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-500.webp 500w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-800.webp 800w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1080.webp 1080w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1600.webp 1600w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp 1920w"
+        "src": "/assets/images/legacey-amen-spa.webp",
+        "srcset": "/assets/images/legacey-amen-spa-p-500.webp 500w, /assets/images/legacey-amen-spa-p-800.webp 800w, /assets/images/legacey-amen-spa-p-1080.webp 1080w, /assets/images/legacey-amen-spa-p-1600.webp 1600w, /assets/images/legacey-amen-spa.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp",
-        "srcset": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-500.webp 500w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-800.webp 800w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1080.webp 1080w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1600.webp 1600w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp 1920w"
+        "src": "/assets/images/legacey-amen-courtyard.webp",
+        "srcset": "/assets/images/legacey-amen-courtyard-p-500.webp 500w, /assets/images/legacey-amen-courtyard-p-800.webp 800w, /assets/images/legacey-amen-courtyard-p-1080.webp 1080w, /assets/images/legacey-amen-courtyard-p-1600.webp 1600w, /assets/images/legacey-amen-courtyard.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp",
-        "srcset": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-500.webp 500w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-800.webp 800w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1080.webp 1080w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1600.webp 1600w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp 1920w"
+        "src": "/assets/images/legacey-amen-clubhouse.webp",
+        "srcset": "/assets/images/legacey-amen-clubhouse-p-500.webp 500w, /assets/images/legacey-amen-clubhouse-p-800.webp 800w, /assets/images/legacey-amen-clubhouse-p-1080.webp 1080w, /assets/images/legacey-amen-clubhouse-p-1600.webp 1600w, /assets/images/legacey-amen-clubhouse.webp 1920w"
       }
     ],
     "pdfUrl": "/assets/docs/6a3526e3c863756e12114af0_034apt_compressed.pdf",
@@ -356,16 +356,16 @@
     "floorplanSrcset": "/assets/images/6a345e0a1c8514388518ec54_6a345c7661bb6f90181aecf7_111-p-500.webp 500w, /assets/images/6a345e0a1c8514388518ec54_6a345c7661bb6f90181aecf7_111-p-800.webp 800w, /assets/images/6a345e0a1c8514388518ec54_6a345c7661bb6f90181aecf7_111-p-1080.webp 1080w, /assets/images/6a345e0a1c8514388518ec54_6a345c7661bb6f90181aecf7_111-p-1600.webp 1600w, /assets/images/6a345e0a1c8514388518ec54_6a345c7661bb6f90181aecf7_111-p-2000.webp 2000w, /assets/images/6a345e0a1c8514388518ec54_6a345c7661bb6f90181aecf7_111.webp 2350w",
     "gallery": [
       {
-        "src": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp",
-        "srcset": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-500.webp 500w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-800.webp 800w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1080.webp 1080w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1600.webp 1600w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp 1920w"
+        "src": "/assets/images/legacey-amen-spa.webp",
+        "srcset": "/assets/images/legacey-amen-spa-p-500.webp 500w, /assets/images/legacey-amen-spa-p-800.webp 800w, /assets/images/legacey-amen-spa-p-1080.webp 1080w, /assets/images/legacey-amen-spa-p-1600.webp 1600w, /assets/images/legacey-amen-spa.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp",
-        "srcset": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-500.webp 500w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-800.webp 800w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1080.webp 1080w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1600.webp 1600w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp 1920w"
+        "src": "/assets/images/legacey-amen-courtyard.webp",
+        "srcset": "/assets/images/legacey-amen-courtyard-p-500.webp 500w, /assets/images/legacey-amen-courtyard-p-800.webp 800w, /assets/images/legacey-amen-courtyard-p-1080.webp 1080w, /assets/images/legacey-amen-courtyard-p-1600.webp 1600w, /assets/images/legacey-amen-courtyard.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp",
-        "srcset": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-500.webp 500w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-800.webp 800w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1080.webp 1080w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1600.webp 1600w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp 1920w"
+        "src": "/assets/images/legacey-amen-clubhouse.webp",
+        "srcset": "/assets/images/legacey-amen-clubhouse-p-500.webp 500w, /assets/images/legacey-amen-clubhouse-p-800.webp 800w, /assets/images/legacey-amen-clubhouse-p-1080.webp 1080w, /assets/images/legacey-amen-clubhouse-p-1600.webp 1600w, /assets/images/legacey-amen-clubhouse.webp 1920w"
       }
     ],
     "pdfUrl": "/assets/docs/6a3526ef9eea545fa969b41e_111apt_compressed.pdf",
@@ -410,16 +410,16 @@
     "floorplanSrcset": "/assets/images/6a345e117400e78c68c15016_6a345c76e6cffe217741c680_112-p-500.webp 500w, /assets/images/6a345e117400e78c68c15016_6a345c76e6cffe217741c680_112-p-800.webp 800w, /assets/images/6a345e117400e78c68c15016_6a345c76e6cffe217741c680_112-p-1080.webp 1080w, /assets/images/6a345e117400e78c68c15016_6a345c76e6cffe217741c680_112-p-1600.webp 1600w, /assets/images/6a345e117400e78c68c15016_6a345c76e6cffe217741c680_112-p-2000.webp 2000w, /assets/images/6a345e117400e78c68c15016_6a345c76e6cffe217741c680_112.webp 2350w",
     "gallery": [
       {
-        "src": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp",
-        "srcset": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-500.webp 500w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-800.webp 800w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1080.webp 1080w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1600.webp 1600w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp 1920w"
+        "src": "/assets/images/legacey-amen-spa.webp",
+        "srcset": "/assets/images/legacey-amen-spa-p-500.webp 500w, /assets/images/legacey-amen-spa-p-800.webp 800w, /assets/images/legacey-amen-spa-p-1080.webp 1080w, /assets/images/legacey-amen-spa-p-1600.webp 1600w, /assets/images/legacey-amen-spa.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp",
-        "srcset": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-500.webp 500w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-800.webp 800w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1080.webp 1080w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1600.webp 1600w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp 1920w"
+        "src": "/assets/images/legacey-amen-courtyard.webp",
+        "srcset": "/assets/images/legacey-amen-courtyard-p-500.webp 500w, /assets/images/legacey-amen-courtyard-p-800.webp 800w, /assets/images/legacey-amen-courtyard-p-1080.webp 1080w, /assets/images/legacey-amen-courtyard-p-1600.webp 1600w, /assets/images/legacey-amen-courtyard.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp",
-        "srcset": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-500.webp 500w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-800.webp 800w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1080.webp 1080w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1600.webp 1600w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp 1920w"
+        "src": "/assets/images/legacey-amen-clubhouse.webp",
+        "srcset": "/assets/images/legacey-amen-clubhouse-p-500.webp 500w, /assets/images/legacey-amen-clubhouse-p-800.webp 800w, /assets/images/legacey-amen-clubhouse-p-1080.webp 1080w, /assets/images/legacey-amen-clubhouse-p-1600.webp 1600w, /assets/images/legacey-amen-clubhouse.webp 1920w"
       }
     ],
     "pdfUrl": "/assets/docs/6a3526fbe16a19b5fba570d6_112apt_compressed.pdf",
@@ -464,16 +464,16 @@
     "floorplanSrcset": "/assets/images/6a345e196bdcca24333bf197_6a345c76afaf96dac2a461df_113-p-500.webp 500w, /assets/images/6a345e196bdcca24333bf197_6a345c76afaf96dac2a461df_113-p-800.webp 800w, /assets/images/6a345e196bdcca24333bf197_6a345c76afaf96dac2a461df_113-p-1080.webp 1080w, /assets/images/6a345e196bdcca24333bf197_6a345c76afaf96dac2a461df_113-p-1600.webp 1600w, /assets/images/6a345e196bdcca24333bf197_6a345c76afaf96dac2a461df_113-p-2000.webp 2000w, /assets/images/6a345e196bdcca24333bf197_6a345c76afaf96dac2a461df_113.webp 2350w",
     "gallery": [
       {
-        "src": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp",
-        "srcset": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-500.webp 500w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-800.webp 800w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1080.webp 1080w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1600.webp 1600w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp 1920w"
+        "src": "/assets/images/legacey-amen-spa.webp",
+        "srcset": "/assets/images/legacey-amen-spa-p-500.webp 500w, /assets/images/legacey-amen-spa-p-800.webp 800w, /assets/images/legacey-amen-spa-p-1080.webp 1080w, /assets/images/legacey-amen-spa-p-1600.webp 1600w, /assets/images/legacey-amen-spa.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp",
-        "srcset": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-500.webp 500w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-800.webp 800w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1080.webp 1080w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1600.webp 1600w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp 1920w"
+        "src": "/assets/images/legacey-amen-courtyard.webp",
+        "srcset": "/assets/images/legacey-amen-courtyard-p-500.webp 500w, /assets/images/legacey-amen-courtyard-p-800.webp 800w, /assets/images/legacey-amen-courtyard-p-1080.webp 1080w, /assets/images/legacey-amen-courtyard-p-1600.webp 1600w, /assets/images/legacey-amen-courtyard.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp",
-        "srcset": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-500.webp 500w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-800.webp 800w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1080.webp 1080w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1600.webp 1600w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp 1920w"
+        "src": "/assets/images/legacey-amen-clubhouse.webp",
+        "srcset": "/assets/images/legacey-amen-clubhouse-p-500.webp 500w, /assets/images/legacey-amen-clubhouse-p-800.webp 800w, /assets/images/legacey-amen-clubhouse-p-1080.webp 1080w, /assets/images/legacey-amen-clubhouse-p-1600.webp 1600w, /assets/images/legacey-amen-clubhouse.webp 1920w"
       }
     ],
     "pdfUrl": "/assets/docs/6a3527049c6bcdb06084310b_113apt_compressed.pdf",
@@ -522,16 +522,16 @@
         "srcset": "/assets/images/6a345e28934f9a8ce27b8044_6a345c76595803f21cba74c1_114_2-p-500.webp 500w, /assets/images/6a345e28934f9a8ce27b8044_6a345c76595803f21cba74c1_114_2-p-800.webp 800w, /assets/images/6a345e28934f9a8ce27b8044_6a345c76595803f21cba74c1_114_2-p-1080.webp 1080w, /assets/images/6a345e28934f9a8ce27b8044_6a345c76595803f21cba74c1_114_2-p-1600.webp 1600w, /assets/images/6a345e28934f9a8ce27b8044_6a345c76595803f21cba74c1_114_2-p-2000.webp 2000w, /assets/images/6a345e28934f9a8ce27b8044_6a345c76595803f21cba74c1_114_2.webp 2350w"
       },
       {
-        "src": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp",
-        "srcset": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-500.webp 500w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-800.webp 800w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1080.webp 1080w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1600.webp 1600w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp 1920w"
+        "src": "/assets/images/legacey-amen-clubhouse.webp",
+        "srcset": "/assets/images/legacey-amen-clubhouse-p-500.webp 500w, /assets/images/legacey-amen-clubhouse-p-800.webp 800w, /assets/images/legacey-amen-clubhouse-p-1080.webp 1080w, /assets/images/legacey-amen-clubhouse-p-1600.webp 1600w, /assets/images/legacey-amen-clubhouse.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp",
-        "srcset": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-500.webp 500w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-800.webp 800w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1080.webp 1080w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1600.webp 1600w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp 1920w"
+        "src": "/assets/images/legacey-amen-courtyard.webp",
+        "srcset": "/assets/images/legacey-amen-courtyard-p-500.webp 500w, /assets/images/legacey-amen-courtyard-p-800.webp 800w, /assets/images/legacey-amen-courtyard-p-1080.webp 1080w, /assets/images/legacey-amen-courtyard-p-1600.webp 1600w, /assets/images/legacey-amen-courtyard.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp",
-        "srcset": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-500.webp 500w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-800.webp 800w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1080.webp 1080w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1600.webp 1600w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp 1920w"
+        "src": "/assets/images/legacey-amen-spa.webp",
+        "srcset": "/assets/images/legacey-amen-spa-p-500.webp 500w, /assets/images/legacey-amen-spa-p-800.webp 800w, /assets/images/legacey-amen-spa-p-1080.webp 1080w, /assets/images/legacey-amen-spa-p-1600.webp 1600w, /assets/images/legacey-amen-spa.webp 1920w"
       }
     ],
     "pdfUrl": "/assets/docs/6a352711117b91ff138121bb_114apt_merged.pdf",
@@ -577,16 +577,16 @@
     "floorplanSrcset": "/assets/images/6a345e3022a1a12b68187810_6a345c75afaf96dac2a4619d_121-p-500.webp 500w, /assets/images/6a345e3022a1a12b68187810_6a345c75afaf96dac2a4619d_121-p-800.webp 800w, /assets/images/6a345e3022a1a12b68187810_6a345c75afaf96dac2a4619d_121-p-1080.webp 1080w, /assets/images/6a345e3022a1a12b68187810_6a345c75afaf96dac2a4619d_121-p-1600.webp 1600w, /assets/images/6a345e3022a1a12b68187810_6a345c75afaf96dac2a4619d_121-p-2000.webp 2000w, /assets/images/6a345e3022a1a12b68187810_6a345c75afaf96dac2a4619d_121.webp 2350w",
     "gallery": [
       {
-        "src": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp",
-        "srcset": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-500.webp 500w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-800.webp 800w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1080.webp 1080w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1600.webp 1600w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp 1920w"
+        "src": "/assets/images/legacey-amen-spa.webp",
+        "srcset": "/assets/images/legacey-amen-spa-p-500.webp 500w, /assets/images/legacey-amen-spa-p-800.webp 800w, /assets/images/legacey-amen-spa-p-1080.webp 1080w, /assets/images/legacey-amen-spa-p-1600.webp 1600w, /assets/images/legacey-amen-spa.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp",
-        "srcset": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-500.webp 500w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-800.webp 800w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1080.webp 1080w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1600.webp 1600w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp 1920w"
+        "src": "/assets/images/legacey-amen-courtyard.webp",
+        "srcset": "/assets/images/legacey-amen-courtyard-p-500.webp 500w, /assets/images/legacey-amen-courtyard-p-800.webp 800w, /assets/images/legacey-amen-courtyard-p-1080.webp 1080w, /assets/images/legacey-amen-courtyard-p-1600.webp 1600w, /assets/images/legacey-amen-courtyard.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp",
-        "srcset": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-500.webp 500w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-800.webp 800w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1080.webp 1080w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1600.webp 1600w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp 1920w"
+        "src": "/assets/images/legacey-amen-clubhouse.webp",
+        "srcset": "/assets/images/legacey-amen-clubhouse-p-500.webp 500w, /assets/images/legacey-amen-clubhouse-p-800.webp 800w, /assets/images/legacey-amen-clubhouse-p-1080.webp 1080w, /assets/images/legacey-amen-clubhouse-p-1600.webp 1600w, /assets/images/legacey-amen-clubhouse.webp 1920w"
       }
     ],
     "pdfUrl": "/assets/docs/6a35271bf0bb965967887b9a_121apt_compressed.pdf",
@@ -631,16 +631,16 @@
     "floorplanSrcset": "/assets/images/6a345e3932d3f4f169cf01e7_6a345c762f8a29dd9c9b38ab_122-p-500.webp 500w, /assets/images/6a345e3932d3f4f169cf01e7_6a345c762f8a29dd9c9b38ab_122-p-800.webp 800w, /assets/images/6a345e3932d3f4f169cf01e7_6a345c762f8a29dd9c9b38ab_122-p-1080.webp 1080w, /assets/images/6a345e3932d3f4f169cf01e7_6a345c762f8a29dd9c9b38ab_122-p-1600.webp 1600w, /assets/images/6a345e3932d3f4f169cf01e7_6a345c762f8a29dd9c9b38ab_122-p-2000.webp 2000w, /assets/images/6a345e3932d3f4f169cf01e7_6a345c762f8a29dd9c9b38ab_122.webp 2350w",
     "gallery": [
       {
-        "src": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp",
-        "srcset": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-500.webp 500w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-800.webp 800w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1080.webp 1080w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1600.webp 1600w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp 1920w"
+        "src": "/assets/images/legacey-amen-spa.webp",
+        "srcset": "/assets/images/legacey-amen-spa-p-500.webp 500w, /assets/images/legacey-amen-spa-p-800.webp 800w, /assets/images/legacey-amen-spa-p-1080.webp 1080w, /assets/images/legacey-amen-spa-p-1600.webp 1600w, /assets/images/legacey-amen-spa.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp",
-        "srcset": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-500.webp 500w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-800.webp 800w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1080.webp 1080w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1600.webp 1600w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp 1920w"
+        "src": "/assets/images/legacey-amen-courtyard.webp",
+        "srcset": "/assets/images/legacey-amen-courtyard-p-500.webp 500w, /assets/images/legacey-amen-courtyard-p-800.webp 800w, /assets/images/legacey-amen-courtyard-p-1080.webp 1080w, /assets/images/legacey-amen-courtyard-p-1600.webp 1600w, /assets/images/legacey-amen-courtyard.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp",
-        "srcset": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-500.webp 500w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-800.webp 800w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1080.webp 1080w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1600.webp 1600w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp 1920w"
+        "src": "/assets/images/legacey-amen-clubhouse.webp",
+        "srcset": "/assets/images/legacey-amen-clubhouse-p-500.webp 500w, /assets/images/legacey-amen-clubhouse-p-800.webp 800w, /assets/images/legacey-amen-clubhouse-p-1080.webp 1080w, /assets/images/legacey-amen-clubhouse-p-1600.webp 1600w, /assets/images/legacey-amen-clubhouse.webp 1920w"
       }
     ],
     "pdfUrl": "/assets/docs/6a3527242b53c388e06cbc5c_122apt_compressed.pdf",
@@ -685,16 +685,16 @@
     "floorplanSrcset": "/assets/images/6a345e4a1a02c0931ef15e54_6a345c76bd54890c94c2d280_123-p-500.webp 500w, /assets/images/6a345e4a1a02c0931ef15e54_6a345c76bd54890c94c2d280_123-p-800.webp 800w, /assets/images/6a345e4a1a02c0931ef15e54_6a345c76bd54890c94c2d280_123-p-1080.webp 1080w, /assets/images/6a345e4a1a02c0931ef15e54_6a345c76bd54890c94c2d280_123-p-1600.webp 1600w, /assets/images/6a345e4a1a02c0931ef15e54_6a345c76bd54890c94c2d280_123-p-2000.webp 2000w, /assets/images/6a345e4a1a02c0931ef15e54_6a345c76bd54890c94c2d280_123.webp 2350w",
     "gallery": [
       {
-        "src": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp",
-        "srcset": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-500.webp 500w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-800.webp 800w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1080.webp 1080w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1600.webp 1600w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp 1920w"
+        "src": "/assets/images/legacey-amen-spa.webp",
+        "srcset": "/assets/images/legacey-amen-spa-p-500.webp 500w, /assets/images/legacey-amen-spa-p-800.webp 800w, /assets/images/legacey-amen-spa-p-1080.webp 1080w, /assets/images/legacey-amen-spa-p-1600.webp 1600w, /assets/images/legacey-amen-spa.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp",
-        "srcset": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-500.webp 500w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-800.webp 800w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1080.webp 1080w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1600.webp 1600w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp 1920w"
+        "src": "/assets/images/legacey-amen-courtyard.webp",
+        "srcset": "/assets/images/legacey-amen-courtyard-p-500.webp 500w, /assets/images/legacey-amen-courtyard-p-800.webp 800w, /assets/images/legacey-amen-courtyard-p-1080.webp 1080w, /assets/images/legacey-amen-courtyard-p-1600.webp 1600w, /assets/images/legacey-amen-courtyard.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp",
-        "srcset": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-500.webp 500w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-800.webp 800w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1080.webp 1080w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1600.webp 1600w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp 1920w"
+        "src": "/assets/images/legacey-amen-clubhouse.webp",
+        "srcset": "/assets/images/legacey-amen-clubhouse-p-500.webp 500w, /assets/images/legacey-amen-clubhouse-p-800.webp 800w, /assets/images/legacey-amen-clubhouse-p-1080.webp 1080w, /assets/images/legacey-amen-clubhouse-p-1600.webp 1600w, /assets/images/legacey-amen-clubhouse.webp 1920w"
       }
     ],
     "pdfUrl": "/assets/docs/6a35272d03a76dcc652d7ada_123apt_compressed.pdf",
@@ -739,16 +739,16 @@
     "floorplanSrcset": "/assets/images/6a345e5b8b0ac7820f95f6ff_6a345c7668c723c7c1bc2fcd_124-p-500.webp 500w, /assets/images/6a345e5b8b0ac7820f95f6ff_6a345c7668c723c7c1bc2fcd_124-p-800.webp 800w, /assets/images/6a345e5b8b0ac7820f95f6ff_6a345c7668c723c7c1bc2fcd_124-p-1080.webp 1080w, /assets/images/6a345e5b8b0ac7820f95f6ff_6a345c7668c723c7c1bc2fcd_124-p-1600.webp 1600w, /assets/images/6a345e5b8b0ac7820f95f6ff_6a345c7668c723c7c1bc2fcd_124-p-2000.webp 2000w, /assets/images/6a345e5b8b0ac7820f95f6ff_6a345c7668c723c7c1bc2fcd_124.webp 2350w",
     "gallery": [
       {
-        "src": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp",
-        "srcset": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-500.webp 500w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-800.webp 800w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1080.webp 1080w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1600.webp 1600w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp 1920w"
+        "src": "/assets/images/legacey-amen-spa.webp",
+        "srcset": "/assets/images/legacey-amen-spa-p-500.webp 500w, /assets/images/legacey-amen-spa-p-800.webp 800w, /assets/images/legacey-amen-spa-p-1080.webp 1080w, /assets/images/legacey-amen-spa-p-1600.webp 1600w, /assets/images/legacey-amen-spa.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp",
-        "srcset": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-500.webp 500w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-800.webp 800w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1080.webp 1080w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1600.webp 1600w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp 1920w"
+        "src": "/assets/images/legacey-amen-courtyard.webp",
+        "srcset": "/assets/images/legacey-amen-courtyard-p-500.webp 500w, /assets/images/legacey-amen-courtyard-p-800.webp 800w, /assets/images/legacey-amen-courtyard-p-1080.webp 1080w, /assets/images/legacey-amen-courtyard-p-1600.webp 1600w, /assets/images/legacey-amen-courtyard.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp",
-        "srcset": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-500.webp 500w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-800.webp 800w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1080.webp 1080w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1600.webp 1600w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp 1920w"
+        "src": "/assets/images/legacey-amen-clubhouse.webp",
+        "srcset": "/assets/images/legacey-amen-clubhouse-p-500.webp 500w, /assets/images/legacey-amen-clubhouse-p-800.webp 800w, /assets/images/legacey-amen-clubhouse-p-1080.webp 1080w, /assets/images/legacey-amen-clubhouse-p-1600.webp 1600w, /assets/images/legacey-amen-clubhouse.webp 1920w"
       }
     ],
     "pdfUrl": "/assets/docs/6a35273747df3603f9c9677d_124apt_compressed.pdf",
@@ -794,16 +794,16 @@
     "floorplanSrcset": "/assets/images/6a345e62bd54890c94c3ad95_6a345c76f340b7301bf20530_131-p-500.webp 500w, /assets/images/6a345e62bd54890c94c3ad95_6a345c76f340b7301bf20530_131-p-800.webp 800w, /assets/images/6a345e62bd54890c94c3ad95_6a345c76f340b7301bf20530_131-p-1080.webp 1080w, /assets/images/6a345e62bd54890c94c3ad95_6a345c76f340b7301bf20530_131-p-1600.webp 1600w, /assets/images/6a345e62bd54890c94c3ad95_6a345c76f340b7301bf20530_131-p-2000.webp 2000w, /assets/images/6a345e62bd54890c94c3ad95_6a345c76f340b7301bf20530_131.webp 2350w",
     "gallery": [
       {
-        "src": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp",
-        "srcset": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-500.webp 500w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-800.webp 800w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1080.webp 1080w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1600.webp 1600w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp 1920w"
+        "src": "/assets/images/legacey-amen-spa.webp",
+        "srcset": "/assets/images/legacey-amen-spa-p-500.webp 500w, /assets/images/legacey-amen-spa-p-800.webp 800w, /assets/images/legacey-amen-spa-p-1080.webp 1080w, /assets/images/legacey-amen-spa-p-1600.webp 1600w, /assets/images/legacey-amen-spa.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp",
-        "srcset": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-500.webp 500w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-800.webp 800w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1080.webp 1080w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1600.webp 1600w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp 1920w"
+        "src": "/assets/images/legacey-amen-courtyard.webp",
+        "srcset": "/assets/images/legacey-amen-courtyard-p-500.webp 500w, /assets/images/legacey-amen-courtyard-p-800.webp 800w, /assets/images/legacey-amen-courtyard-p-1080.webp 1080w, /assets/images/legacey-amen-courtyard-p-1600.webp 1600w, /assets/images/legacey-amen-courtyard.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp",
-        "srcset": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-500.webp 500w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-800.webp 800w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1080.webp 1080w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1600.webp 1600w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp 1920w"
+        "src": "/assets/images/legacey-amen-clubhouse.webp",
+        "srcset": "/assets/images/legacey-amen-clubhouse-p-500.webp 500w, /assets/images/legacey-amen-clubhouse-p-800.webp 800w, /assets/images/legacey-amen-clubhouse-p-1080.webp 1080w, /assets/images/legacey-amen-clubhouse-p-1600.webp 1600w, /assets/images/legacey-amen-clubhouse.webp 1920w"
       }
     ],
     "pdfUrl": "/assets/docs/6a3527451e150e5cd7733ff6_131apt_compressed.pdf",
@@ -849,16 +849,16 @@
     "floorplanSrcset": "/assets/images/6a345e731c85143885191213_6a345c78b4cc4746b16e875d_132-p-500.webp 500w, /assets/images/6a345e731c85143885191213_6a345c78b4cc4746b16e875d_132-p-800.webp 800w, /assets/images/6a345e731c85143885191213_6a345c78b4cc4746b16e875d_132-p-1080.webp 1080w, /assets/images/6a345e731c85143885191213_6a345c78b4cc4746b16e875d_132-p-1600.webp 1600w, /assets/images/6a345e731c85143885191213_6a345c78b4cc4746b16e875d_132-p-2000.webp 2000w, /assets/images/6a345e731c85143885191213_6a345c78b4cc4746b16e875d_132.webp 2350w",
     "gallery": [
       {
-        "src": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp",
-        "srcset": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-500.webp 500w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-800.webp 800w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1080.webp 1080w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1600.webp 1600w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp 1920w"
+        "src": "/assets/images/legacey-amen-spa.webp",
+        "srcset": "/assets/images/legacey-amen-spa-p-500.webp 500w, /assets/images/legacey-amen-spa-p-800.webp 800w, /assets/images/legacey-amen-spa-p-1080.webp 1080w, /assets/images/legacey-amen-spa-p-1600.webp 1600w, /assets/images/legacey-amen-spa.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp",
-        "srcset": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-500.webp 500w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-800.webp 800w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1080.webp 1080w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1600.webp 1600w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp 1920w"
+        "src": "/assets/images/legacey-amen-courtyard.webp",
+        "srcset": "/assets/images/legacey-amen-courtyard-p-500.webp 500w, /assets/images/legacey-amen-courtyard-p-800.webp 800w, /assets/images/legacey-amen-courtyard-p-1080.webp 1080w, /assets/images/legacey-amen-courtyard-p-1600.webp 1600w, /assets/images/legacey-amen-courtyard.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp",
-        "srcset": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-500.webp 500w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-800.webp 800w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1080.webp 1080w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1600.webp 1600w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp 1920w"
+        "src": "/assets/images/legacey-amen-clubhouse.webp",
+        "srcset": "/assets/images/legacey-amen-clubhouse-p-500.webp 500w, /assets/images/legacey-amen-clubhouse-p-800.webp 800w, /assets/images/legacey-amen-clubhouse-p-1080.webp 1080w, /assets/images/legacey-amen-clubhouse-p-1600.webp 1600w, /assets/images/legacey-amen-clubhouse.webp 1920w"
       }
     ],
     "pdfUrl": "/assets/docs/6a352750ca34a7520d5f0f6b_132apt_compressed.pdf",
@@ -904,16 +904,16 @@
     "floorplanSrcset": "/assets/images/6a345e7d1c85143885191444_6a345c786da993be14f64ed5_133-p-500.webp 500w, /assets/images/6a345e7d1c85143885191444_6a345c786da993be14f64ed5_133-p-800.webp 800w, /assets/images/6a345e7d1c85143885191444_6a345c786da993be14f64ed5_133-p-1080.webp 1080w, /assets/images/6a345e7d1c85143885191444_6a345c786da993be14f64ed5_133-p-1600.webp 1600w, /assets/images/6a345e7d1c85143885191444_6a345c786da993be14f64ed5_133-p-2000.webp 2000w, /assets/images/6a345e7d1c85143885191444_6a345c786da993be14f64ed5_133.webp 2350w",
     "gallery": [
       {
-        "src": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp",
-        "srcset": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-500.webp 500w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-800.webp 800w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1080.webp 1080w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1600.webp 1600w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp 1920w"
+        "src": "/assets/images/legacey-amen-spa.webp",
+        "srcset": "/assets/images/legacey-amen-spa-p-500.webp 500w, /assets/images/legacey-amen-spa-p-800.webp 800w, /assets/images/legacey-amen-spa-p-1080.webp 1080w, /assets/images/legacey-amen-spa-p-1600.webp 1600w, /assets/images/legacey-amen-spa.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp",
-        "srcset": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-500.webp 500w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-800.webp 800w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1080.webp 1080w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1600.webp 1600w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp 1920w"
+        "src": "/assets/images/legacey-amen-courtyard.webp",
+        "srcset": "/assets/images/legacey-amen-courtyard-p-500.webp 500w, /assets/images/legacey-amen-courtyard-p-800.webp 800w, /assets/images/legacey-amen-courtyard-p-1080.webp 1080w, /assets/images/legacey-amen-courtyard-p-1600.webp 1600w, /assets/images/legacey-amen-courtyard.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp",
-        "srcset": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-500.webp 500w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-800.webp 800w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1080.webp 1080w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1600.webp 1600w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp 1920w"
+        "src": "/assets/images/legacey-amen-clubhouse.webp",
+        "srcset": "/assets/images/legacey-amen-clubhouse-p-500.webp 500w, /assets/images/legacey-amen-clubhouse-p-800.webp 800w, /assets/images/legacey-amen-clubhouse-p-1080.webp 1080w, /assets/images/legacey-amen-clubhouse-p-1600.webp 1600w, /assets/images/legacey-amen-clubhouse.webp 1920w"
       }
     ],
     "pdfUrl": "/assets/docs/6a3527591ee879a1b118fe94_133apt_compressed.pdf",
@@ -959,16 +959,16 @@
     "floorplanSrcset": "/assets/images/6a345e8777dddf106288b222_6a345c7844b8416906f3ffd8_134-p-500.webp 500w, /assets/images/6a345e8777dddf106288b222_6a345c7844b8416906f3ffd8_134-p-800.webp 800w, /assets/images/6a345e8777dddf106288b222_6a345c7844b8416906f3ffd8_134-p-1080.webp 1080w, /assets/images/6a345e8777dddf106288b222_6a345c7844b8416906f3ffd8_134-p-1600.webp 1600w, /assets/images/6a345e8777dddf106288b222_6a345c7844b8416906f3ffd8_134-p-2000.webp 2000w, /assets/images/6a345e8777dddf106288b222_6a345c7844b8416906f3ffd8_134.webp 2350w",
     "gallery": [
       {
-        "src": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp",
-        "srcset": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-500.webp 500w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-800.webp 800w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1080.webp 1080w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1600.webp 1600w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp 1920w"
+        "src": "/assets/images/legacey-amen-spa.webp",
+        "srcset": "/assets/images/legacey-amen-spa-p-500.webp 500w, /assets/images/legacey-amen-spa-p-800.webp 800w, /assets/images/legacey-amen-spa-p-1080.webp 1080w, /assets/images/legacey-amen-spa-p-1600.webp 1600w, /assets/images/legacey-amen-spa.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp",
-        "srcset": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-500.webp 500w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-800.webp 800w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1080.webp 1080w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1600.webp 1600w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp 1920w"
+        "src": "/assets/images/legacey-amen-courtyard.webp",
+        "srcset": "/assets/images/legacey-amen-courtyard-p-500.webp 500w, /assets/images/legacey-amen-courtyard-p-800.webp 800w, /assets/images/legacey-amen-courtyard-p-1080.webp 1080w, /assets/images/legacey-amen-courtyard-p-1600.webp 1600w, /assets/images/legacey-amen-courtyard.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp",
-        "srcset": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-500.webp 500w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-800.webp 800w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1080.webp 1080w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1600.webp 1600w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp 1920w"
+        "src": "/assets/images/legacey-amen-clubhouse.webp",
+        "srcset": "/assets/images/legacey-amen-clubhouse-p-500.webp 500w, /assets/images/legacey-amen-clubhouse-p-800.webp 800w, /assets/images/legacey-amen-clubhouse-p-1080.webp 1080w, /assets/images/legacey-amen-clubhouse-p-1600.webp 1600w, /assets/images/legacey-amen-clubhouse.webp 1920w"
       }
     ],
     "pdfUrl": "/assets/docs/6a352764117b91ff138147c8_134apt_compressed.pdf",
@@ -1014,16 +1014,16 @@
     "floorplanSrcset": "/assets/images/6a345e91f6eb25dc22b1f05a_6a345c7827147ebfc4bc0f4b_211-p-500.webp 500w, /assets/images/6a345e91f6eb25dc22b1f05a_6a345c7827147ebfc4bc0f4b_211-p-800.webp 800w, /assets/images/6a345e91f6eb25dc22b1f05a_6a345c7827147ebfc4bc0f4b_211-p-1080.webp 1080w, /assets/images/6a345e91f6eb25dc22b1f05a_6a345c7827147ebfc4bc0f4b_211-p-1600.webp 1600w, /assets/images/6a345e91f6eb25dc22b1f05a_6a345c7827147ebfc4bc0f4b_211-p-2000.webp 2000w, /assets/images/6a345e91f6eb25dc22b1f05a_6a345c7827147ebfc4bc0f4b_211.webp 2350w",
     "gallery": [
       {
-        "src": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp",
-        "srcset": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-500.webp 500w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-800.webp 800w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1080.webp 1080w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1600.webp 1600w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp 1920w"
+        "src": "/assets/images/legacey-amen-spa.webp",
+        "srcset": "/assets/images/legacey-amen-spa-p-500.webp 500w, /assets/images/legacey-amen-spa-p-800.webp 800w, /assets/images/legacey-amen-spa-p-1080.webp 1080w, /assets/images/legacey-amen-spa-p-1600.webp 1600w, /assets/images/legacey-amen-spa.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp",
-        "srcset": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-500.webp 500w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-800.webp 800w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1080.webp 1080w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1600.webp 1600w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp 1920w"
+        "src": "/assets/images/legacey-amen-courtyard.webp",
+        "srcset": "/assets/images/legacey-amen-courtyard-p-500.webp 500w, /assets/images/legacey-amen-courtyard-p-800.webp 800w, /assets/images/legacey-amen-courtyard-p-1080.webp 1080w, /assets/images/legacey-amen-courtyard-p-1600.webp 1600w, /assets/images/legacey-amen-courtyard.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp",
-        "srcset": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-500.webp 500w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-800.webp 800w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1080.webp 1080w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1600.webp 1600w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp 1920w"
+        "src": "/assets/images/legacey-amen-clubhouse.webp",
+        "srcset": "/assets/images/legacey-amen-clubhouse-p-500.webp 500w, /assets/images/legacey-amen-clubhouse-p-800.webp 800w, /assets/images/legacey-amen-clubhouse-p-1080.webp 1080w, /assets/images/legacey-amen-clubhouse-p-1600.webp 1600w, /assets/images/legacey-amen-clubhouse.webp 1920w"
       }
     ],
     "pdfUrl": "/assets/docs/6a35276ec039057ad73f16f2_211apt_compressed.pdf",
@@ -1069,16 +1069,16 @@
     "floorplanSrcset": "/assets/images/6a345e98d4cbbca7e411b626_6a345c78b492933cc245ff76_212-p-500.webp 500w, /assets/images/6a345e98d4cbbca7e411b626_6a345c78b492933cc245ff76_212-p-800.webp 800w, /assets/images/6a345e98d4cbbca7e411b626_6a345c78b492933cc245ff76_212-p-1080.webp 1080w, /assets/images/6a345e98d4cbbca7e411b626_6a345c78b492933cc245ff76_212-p-1600.webp 1600w, /assets/images/6a345e98d4cbbca7e411b626_6a345c78b492933cc245ff76_212-p-2000.webp 2000w, /assets/images/6a345e98d4cbbca7e411b626_6a345c78b492933cc245ff76_212.webp 2350w",
     "gallery": [
       {
-        "src": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp",
-        "srcset": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-500.webp 500w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-800.webp 800w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1080.webp 1080w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1600.webp 1600w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp 1920w"
+        "src": "/assets/images/legacey-amen-spa.webp",
+        "srcset": "/assets/images/legacey-amen-spa-p-500.webp 500w, /assets/images/legacey-amen-spa-p-800.webp 800w, /assets/images/legacey-amen-spa-p-1080.webp 1080w, /assets/images/legacey-amen-spa-p-1600.webp 1600w, /assets/images/legacey-amen-spa.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp",
-        "srcset": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-500.webp 500w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-800.webp 800w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1080.webp 1080w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1600.webp 1600w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp 1920w"
+        "src": "/assets/images/legacey-amen-courtyard.webp",
+        "srcset": "/assets/images/legacey-amen-courtyard-p-500.webp 500w, /assets/images/legacey-amen-courtyard-p-800.webp 800w, /assets/images/legacey-amen-courtyard-p-1080.webp 1080w, /assets/images/legacey-amen-courtyard-p-1600.webp 1600w, /assets/images/legacey-amen-courtyard.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp",
-        "srcset": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-500.webp 500w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-800.webp 800w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1080.webp 1080w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1600.webp 1600w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp 1920w"
+        "src": "/assets/images/legacey-amen-clubhouse.webp",
+        "srcset": "/assets/images/legacey-amen-clubhouse-p-500.webp 500w, /assets/images/legacey-amen-clubhouse-p-800.webp 800w, /assets/images/legacey-amen-clubhouse-p-1080.webp 1080w, /assets/images/legacey-amen-clubhouse-p-1600.webp 1600w, /assets/images/legacey-amen-clubhouse.webp 1920w"
       }
     ],
     "pdfUrl": "/assets/docs/6a352777629fe0b582617cfd_212apt_compressed.pdf",
@@ -1124,16 +1124,16 @@
     "floorplanSrcset": "/assets/images/6a345ea9e8b7f65792d46d07_6a345c78ac4c78a4157613a6_213-p-500.webp 500w, /assets/images/6a345ea9e8b7f65792d46d07_6a345c78ac4c78a4157613a6_213-p-800.webp 800w, /assets/images/6a345ea9e8b7f65792d46d07_6a345c78ac4c78a4157613a6_213-p-1080.webp 1080w, /assets/images/6a345ea9e8b7f65792d46d07_6a345c78ac4c78a4157613a6_213-p-1600.webp 1600w, /assets/images/6a345ea9e8b7f65792d46d07_6a345c78ac4c78a4157613a6_213-p-2000.webp 2000w, /assets/images/6a345ea9e8b7f65792d46d07_6a345c78ac4c78a4157613a6_213.webp 2350w",
     "gallery": [
       {
-        "src": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp",
-        "srcset": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-500.webp 500w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-800.webp 800w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1080.webp 1080w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1600.webp 1600w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp 1920w"
+        "src": "/assets/images/legacey-amen-spa.webp",
+        "srcset": "/assets/images/legacey-amen-spa-p-500.webp 500w, /assets/images/legacey-amen-spa-p-800.webp 800w, /assets/images/legacey-amen-spa-p-1080.webp 1080w, /assets/images/legacey-amen-spa-p-1600.webp 1600w, /assets/images/legacey-amen-spa.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp",
-        "srcset": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-500.webp 500w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-800.webp 800w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1080.webp 1080w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1600.webp 1600w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp 1920w"
+        "src": "/assets/images/legacey-amen-courtyard.webp",
+        "srcset": "/assets/images/legacey-amen-courtyard-p-500.webp 500w, /assets/images/legacey-amen-courtyard-p-800.webp 800w, /assets/images/legacey-amen-courtyard-p-1080.webp 1080w, /assets/images/legacey-amen-courtyard-p-1600.webp 1600w, /assets/images/legacey-amen-courtyard.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp",
-        "srcset": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-500.webp 500w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-800.webp 800w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1080.webp 1080w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1600.webp 1600w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp 1920w"
+        "src": "/assets/images/legacey-amen-clubhouse.webp",
+        "srcset": "/assets/images/legacey-amen-clubhouse-p-500.webp 500w, /assets/images/legacey-amen-clubhouse-p-800.webp 800w, /assets/images/legacey-amen-clubhouse-p-1080.webp 1080w, /assets/images/legacey-amen-clubhouse-p-1600.webp 1600w, /assets/images/legacey-amen-clubhouse.webp 1920w"
       }
     ],
     "pdfUrl": "/assets/docs/6a352780090fb3eb90d8d9cd_213apt_compressed.pdf",
@@ -1179,16 +1179,16 @@
     "floorplanSrcset": "/assets/images/6a345eb1bcec9ace0219ebbb_6a345c78ac4c78a4157613a3_221-p-500.webp 500w, /assets/images/6a345eb1bcec9ace0219ebbb_6a345c78ac4c78a4157613a3_221-p-800.webp 800w, /assets/images/6a345eb1bcec9ace0219ebbb_6a345c78ac4c78a4157613a3_221-p-1080.webp 1080w, /assets/images/6a345eb1bcec9ace0219ebbb_6a345c78ac4c78a4157613a3_221-p-1600.webp 1600w, /assets/images/6a345eb1bcec9ace0219ebbb_6a345c78ac4c78a4157613a3_221-p-2000.webp 2000w, /assets/images/6a345eb1bcec9ace0219ebbb_6a345c78ac4c78a4157613a3_221.webp 2350w",
     "gallery": [
       {
-        "src": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp",
-        "srcset": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-500.webp 500w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-800.webp 800w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1080.webp 1080w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1600.webp 1600w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp 1920w"
+        "src": "/assets/images/legacey-amen-spa.webp",
+        "srcset": "/assets/images/legacey-amen-spa-p-500.webp 500w, /assets/images/legacey-amen-spa-p-800.webp 800w, /assets/images/legacey-amen-spa-p-1080.webp 1080w, /assets/images/legacey-amen-spa-p-1600.webp 1600w, /assets/images/legacey-amen-spa.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp",
-        "srcset": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-500.webp 500w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-800.webp 800w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1080.webp 1080w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1600.webp 1600w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp 1920w"
+        "src": "/assets/images/legacey-amen-courtyard.webp",
+        "srcset": "/assets/images/legacey-amen-courtyard-p-500.webp 500w, /assets/images/legacey-amen-courtyard-p-800.webp 800w, /assets/images/legacey-amen-courtyard-p-1080.webp 1080w, /assets/images/legacey-amen-courtyard-p-1600.webp 1600w, /assets/images/legacey-amen-courtyard.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp",
-        "srcset": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-500.webp 500w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-800.webp 800w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1080.webp 1080w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1600.webp 1600w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp 1920w"
+        "src": "/assets/images/legacey-amen-clubhouse.webp",
+        "srcset": "/assets/images/legacey-amen-clubhouse-p-500.webp 500w, /assets/images/legacey-amen-clubhouse-p-800.webp 800w, /assets/images/legacey-amen-clubhouse-p-1080.webp 1080w, /assets/images/legacey-amen-clubhouse-p-1600.webp 1600w, /assets/images/legacey-amen-clubhouse.webp 1920w"
       }
     ],
     "pdfUrl": "/assets/docs/6a3527911d9e1e570f45ba6a_221apt_compressed.pdf",
@@ -1234,16 +1234,16 @@
     "floorplanSrcset": "/assets/images/6a345ebd8f01ce67d4e9dd40_6a345c789c5162a25ad50df3_222-p-500.webp 500w, /assets/images/6a345ebd8f01ce67d4e9dd40_6a345c789c5162a25ad50df3_222-p-800.webp 800w, /assets/images/6a345ebd8f01ce67d4e9dd40_6a345c789c5162a25ad50df3_222-p-1080.webp 1080w, /assets/images/6a345ebd8f01ce67d4e9dd40_6a345c789c5162a25ad50df3_222-p-1600.webp 1600w, /assets/images/6a345ebd8f01ce67d4e9dd40_6a345c789c5162a25ad50df3_222-p-2000.webp 2000w, /assets/images/6a345ebd8f01ce67d4e9dd40_6a345c789c5162a25ad50df3_222.webp 2350w",
     "gallery": [
       {
-        "src": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp",
-        "srcset": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-500.webp 500w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-800.webp 800w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1080.webp 1080w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1600.webp 1600w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp 1920w"
+        "src": "/assets/images/legacey-amen-spa.webp",
+        "srcset": "/assets/images/legacey-amen-spa-p-500.webp 500w, /assets/images/legacey-amen-spa-p-800.webp 800w, /assets/images/legacey-amen-spa-p-1080.webp 1080w, /assets/images/legacey-amen-spa-p-1600.webp 1600w, /assets/images/legacey-amen-spa.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp",
-        "srcset": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-500.webp 500w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-800.webp 800w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1080.webp 1080w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1600.webp 1600w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp 1920w"
+        "src": "/assets/images/legacey-amen-courtyard.webp",
+        "srcset": "/assets/images/legacey-amen-courtyard-p-500.webp 500w, /assets/images/legacey-amen-courtyard-p-800.webp 800w, /assets/images/legacey-amen-courtyard-p-1080.webp 1080w, /assets/images/legacey-amen-courtyard-p-1600.webp 1600w, /assets/images/legacey-amen-courtyard.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp",
-        "srcset": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-500.webp 500w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-800.webp 800w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1080.webp 1080w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1600.webp 1600w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp 1920w"
+        "src": "/assets/images/legacey-amen-clubhouse.webp",
+        "srcset": "/assets/images/legacey-amen-clubhouse-p-500.webp 500w, /assets/images/legacey-amen-clubhouse-p-800.webp 800w, /assets/images/legacey-amen-clubhouse-p-1080.webp 1080w, /assets/images/legacey-amen-clubhouse-p-1600.webp 1600w, /assets/images/legacey-amen-clubhouse.webp 1920w"
       }
     ],
     "pdfUrl": "/assets/docs/6a35279a36fe5f1750729773_222apt_compressed.pdf",
@@ -1289,16 +1289,16 @@
     "floorplanSrcset": "/assets/images/6a345ec5f7eed0819956088f_6a345c788f01ce67d4e9365b_223-p-500.webp 500w, /assets/images/6a345ec5f7eed0819956088f_6a345c788f01ce67d4e9365b_223-p-800.webp 800w, /assets/images/6a345ec5f7eed0819956088f_6a345c788f01ce67d4e9365b_223-p-1080.webp 1080w, /assets/images/6a345ec5f7eed0819956088f_6a345c788f01ce67d4e9365b_223-p-1600.webp 1600w, /assets/images/6a345ec5f7eed0819956088f_6a345c788f01ce67d4e9365b_223-p-2000.webp 2000w, /assets/images/6a345ec5f7eed0819956088f_6a345c788f01ce67d4e9365b_223.webp 2350w",
     "gallery": [
       {
-        "src": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp",
-        "srcset": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-500.webp 500w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-800.webp 800w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1080.webp 1080w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1600.webp 1600w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp 1920w"
+        "src": "/assets/images/legacey-amen-spa.webp",
+        "srcset": "/assets/images/legacey-amen-spa-p-500.webp 500w, /assets/images/legacey-amen-spa-p-800.webp 800w, /assets/images/legacey-amen-spa-p-1080.webp 1080w, /assets/images/legacey-amen-spa-p-1600.webp 1600w, /assets/images/legacey-amen-spa.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp",
-        "srcset": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-500.webp 500w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-800.webp 800w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1080.webp 1080w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1600.webp 1600w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp 1920w"
+        "src": "/assets/images/legacey-amen-courtyard.webp",
+        "srcset": "/assets/images/legacey-amen-courtyard-p-500.webp 500w, /assets/images/legacey-amen-courtyard-p-800.webp 800w, /assets/images/legacey-amen-courtyard-p-1080.webp 1080w, /assets/images/legacey-amen-courtyard-p-1600.webp 1600w, /assets/images/legacey-amen-courtyard.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp",
-        "srcset": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-500.webp 500w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-800.webp 800w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1080.webp 1080w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1600.webp 1600w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp 1920w"
+        "src": "/assets/images/legacey-amen-clubhouse.webp",
+        "srcset": "/assets/images/legacey-amen-clubhouse-p-500.webp 500w, /assets/images/legacey-amen-clubhouse-p-800.webp 800w, /assets/images/legacey-amen-clubhouse-p-1080.webp 1080w, /assets/images/legacey-amen-clubhouse-p-1600.webp 1600w, /assets/images/legacey-amen-clubhouse.webp 1920w"
       }
     ],
     "pdfUrl": "/assets/docs/6a3527a37f19ea8c03013f56_223apt_compressed.pdf",
@@ -1344,16 +1344,16 @@
     "floorplanSrcset": "/assets/images/6a345ecdac4c78a41576f45f_6a345c78a24587924e09d9dc_224-p-500.webp 500w, /assets/images/6a345ecdac4c78a41576f45f_6a345c78a24587924e09d9dc_224-p-800.webp 800w, /assets/images/6a345ecdac4c78a41576f45f_6a345c78a24587924e09d9dc_224-p-1080.webp 1080w, /assets/images/6a345ecdac4c78a41576f45f_6a345c78a24587924e09d9dc_224-p-1600.webp 1600w, /assets/images/6a345ecdac4c78a41576f45f_6a345c78a24587924e09d9dc_224-p-2000.webp 2000w, /assets/images/6a345ecdac4c78a41576f45f_6a345c78a24587924e09d9dc_224.webp 2350w",
     "gallery": [
       {
-        "src": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp",
-        "srcset": "/assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-500.webp 500w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-800.webp 800w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1080.webp 1080w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom-p-1600.webp 1600w, /assets/images/6a1e3e018e13335cdfe5bffc_era-residence-bathroom.webp 1920w"
+        "src": "/assets/images/legacey-amen-spa.webp",
+        "srcset": "/assets/images/legacey-amen-spa-p-500.webp 500w, /assets/images/legacey-amen-spa-p-800.webp 800w, /assets/images/legacey-amen-spa-p-1080.webp 1080w, /assets/images/legacey-amen-spa-p-1600.webp 1600w, /assets/images/legacey-amen-spa.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp",
-        "srcset": "/assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-500.webp 500w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-800.webp 800w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1080.webp 1080w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor-p-1600.webp 1600w, /assets/images/6a1e3e0735b657ba4b1313cc_era-residence-ground-floor.webp 1920w"
+        "src": "/assets/images/legacey-amen-courtyard.webp",
+        "srcset": "/assets/images/legacey-amen-courtyard-p-500.webp 500w, /assets/images/legacey-amen-courtyard-p-800.webp 800w, /assets/images/legacey-amen-courtyard-p-1080.webp 1080w, /assets/images/legacey-amen-courtyard-p-1600.webp 1600w, /assets/images/legacey-amen-courtyard.webp 1920w"
       },
       {
-        "src": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp",
-        "srcset": "/assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-500.webp 500w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-800.webp 800w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1080.webp 1080w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen-p-1600.webp 1600w, /assets/images/6a1e3e0cf0513cfd006653b6_era-residence-kitchen.webp 1920w"
+        "src": "/assets/images/legacey-amen-clubhouse.webp",
+        "srcset": "/assets/images/legacey-amen-clubhouse-p-500.webp 500w, /assets/images/legacey-amen-clubhouse-p-800.webp 800w, /assets/images/legacey-amen-clubhouse-p-1080.webp 1080w, /assets/images/legacey-amen-clubhouse-p-1600.webp 1600w, /assets/images/legacey-amen-clubhouse.webp 1920w"
       }
     ],
     "pdfUrl": "/assets/docs/6a3527ac30f3515af9949669_224apt_compressed.pdf",

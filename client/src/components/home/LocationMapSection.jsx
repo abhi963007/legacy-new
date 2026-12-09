@@ -38,7 +38,7 @@ export function LocationMapSection() {
                           <img
                             alt=""
                             className={cloud.className}
-                            loading="eager"
+                            loading="lazy" decoding="async"
                             src={cloud.src}
                             srcSet={cloud.srcSet}
                             sizes={cloud.sizes}
@@ -102,7 +102,7 @@ export function LocationMapSection() {
                 <img
                   alt="Aerial view of The Legacey 12-tower gated community in Manikonda, Hyderabad with Outer Ring Road skyline."
                   className="img h-auto"
-                  loading="eager"
+                  loading="lazy" decoding="async"
                   sizes="(max-width: 1920px) 100vw, 1920px"
                   src="/assets/images/legacey-location-aerial.webp"
                   srcSet="/assets/images/legacey-location-aerial-p-500.webp 500w, /assets/images/legacey-location-aerial-p-800.webp 800w, /assets/images/legacey-location-aerial-p-1080.webp 1080w, /assets/images/legacey-location-aerial-p-1600.webp 1600w, /assets/images/legacey-location-aerial.webp 1920w"

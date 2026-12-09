@@ -15,7 +15,7 @@ export function BenefitInlineCard({ benefit, gridStyle }) {
         </div>
         <div className="benefit-card_bg">
           <div className="img-w" data-parallax="w">
-            <img alt="" className="img-p" data-parallax="img" loading="eager" src={benefit.image} />
+            <img alt="" className="img-p" data-parallax="img" loading="lazy" decoding="async" src={benefit.image} />
             <div className="img-over-grad" />
             <div className="img-over-grad" />
           </div>

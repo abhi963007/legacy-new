@@ -37,16 +37,17 @@ export function LivingSpaceSection() {
                         <img
                           alt="Outdoor seating with modern chair, ottoman, table, and orange drink in a garden with pink flowers."
                           className="img"
-                          loading="eager"
+                          loading="lazy" decoding="async"
                           sizes="(max-width: 1920px) 100vw, 1920px"
-                          src="/assets/images/6a1571e51d50c8bcf5f4bb3d_era-residence-garden-2.webp"
-                          srcSet="/assets/images/6a1571e51d50c8bcf5f4bb3d_era-residence-garden-2-p-500.png 500w, /assets/images/6a1571e51d50c8bcf5f4bb3d_era-residence-garden-2-p-800.png 800w, /assets/images/6a1571e51d50c8bcf5f4bb3d_era-residence-garden-2.webp 1920w"
+                          src="/assets/images/legacey-amen-pool.webp"
+                          srcSet="/assets/images/legacey-amen-pool-p-500.webp 500w, /assets/images/legacey-amen-pool-p-800.webp 800w, /assets/images/legacey-amen-pool.webp 1920w"
                         />
                       </div>
                     </div>
                     <div className="flower interior" data-parallax="ctn-up">
                       <video
                         className="video"
+                        preload="none"
                         disablePictureInPicture
                         loop
                         muted
@@ -81,10 +82,10 @@ export function LivingSpaceSection() {
                       <img
                         alt="Sunlit terrace with cushioned seating, wooden tables, plants, flowering vine canopy, and ocean in the distance."
                         className="img"
-                        loading="eager"
+                        loading="lazy" decoding="async"
                         sizes="(max-width: 1920px) 100vw, 1920px"
-                        src="/assets/images/6a15723f346e4b3a6c0af26a_era-residence-terrace.webp"
-                        srcSet="/assets/images/6a15723f346e4b3a6c0af26a_era-residence-terrace-p-500.png 500w, /assets/images/6a15723f346e4b3a6c0af26a_era-residence-terrace-p-800.png 800w, /assets/images/6a15723f346e4b3a6c0af26a_era-residence-terrace-p-1080.png 1080w, /assets/images/6a15723f346e4b3a6c0af26a_era-residence-terrace.webp 1920w"
+                        src="/assets/images/legacey-amen-clubhouse.webp"
+                        srcSet="/assets/images/legacey-amen-clubhouse-p-500.webp 500w, /assets/images/legacey-amen-clubhouse-p-800.webp 800w, /assets/images/legacey-amen-clubhouse-p-1080.webp 1080w, /assets/images/legacey-amen-clubhouse.webp 1920w"
                       />
                     </div>
                   </div>
@@ -128,7 +129,7 @@ export function LivingSpaceSection() {
                             <img
                               alt=""
                               className="img"
-                              loading="eager"
+                              loading="lazy" decoding="async"
                               sizes="100vw"
                               src={slide.image}
                               srcSet={slide.srcset}

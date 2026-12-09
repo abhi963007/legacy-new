@@ -15,6 +15,14 @@ import {
   scrollToTop,
 } from './animations/eraEngine.js';
 
+const BRAND = 'The Legacey by Ananda Homes';
+const TITLES = {
+  '/': `${BRAND} — Luxury Residences in Manikonda, Hyderabad`,
+  '/apartments': `2, 2.5 & 3 BHK Residences — ${BRAND}`,
+  '/contact': `Contact & Site Visit — ${BRAND}`,
+  '/coming-soon': BRAND,
+};
+
 export default function App() {
   const location = useLocation();
   const [preloaderReady, setPreloaderReady] = useState(false);
@@ -24,7 +32,10 @@ export default function App() {
     initGlobalLenis();
     const ac = new AbortController();
 
+    let lastW = window.innerWidth;
     const onResize = () => {
+      if (window.innerWidth === lastW && document.documentElement.style.getPropertyValue('--_100svh')) return;
+      lastW = window.innerWidth;
       document.documentElement.style.setProperty('--_100svh', `${window.innerHeight}px`);
     };
     window.addEventListener('resize', onResize, { signal: ac.signal });
@@ -35,6 +46,18 @@ export default function App() {
 
     return () => ac.abort();
   }, []);
+
+  const firstTitleRef = useRef(true);
+  useEffect(() => {
+    if (firstTitleRef.current) {
+      firstTitleRef.current = false;
+      if (document.title) return;
+    }
+    const p = location.pathname.replace(/\/+$/, '') || '/';
+    document.title = p.startsWith('/apartments/')
+      ? `Residence ${p.split('/')[2]} — ${BRAND}`
+      : TITLES[p] || BRAND;
+  }, [location.pathname]);
 
   useEffect(() => {
     if (!preloaderReady) return;

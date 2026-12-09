@@ -75,7 +75,7 @@ export function BenefitsSliderSection() {
                                 <img
                                   alt=""
                                   className="img"
-                                  loading="eager"
+                                  loading="lazy" decoding="async"
                                   sizes="100vw"
                                   src={slide.image}
                                   srcSet={slide.srcset}

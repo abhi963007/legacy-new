@@ -49,7 +49,7 @@ export function OtherAccordionSection() {
                                 {item.logo && (
                                   <>
                                     <div className="other-card_info_logo" data-accordion-card="ctn">
-                                      <img alt="" className="logo b" loading="eager" src={item.logo} />
+                                      <img alt="" className="logo b" loading="lazy" decoding="async" src={item.logo} />
                                     </div>
                                     <div className="u-32" />
                                   </>
@@ -77,6 +77,7 @@ export function OtherAccordionSection() {
           <div className="flower other" data-parallax="ctn-down">
             <video
               className="video"
+              preload="none"
               disablePictureInPicture
               loop
               muted

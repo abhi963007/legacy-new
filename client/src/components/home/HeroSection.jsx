@@ -82,7 +82,7 @@ export function HeroSection() {
                       <img
                         alt="The Legacey by Ananda Homes daytime courtyard pool and G+22 towers"
                         className="img h-auto hero-img"
-                        loading="eager"
+                        loading="eager" decoding="async"
                         sizes="(max-width: 1920px) 100vw, 1920px"
                         src="/assets/images/legacey-hero-day.webp"
                         srcSet="/assets/images/legacey-hero-day-p-500.webp 500w, /assets/images/legacey-hero-day-p-800.webp 800w, /assets/images/legacey-hero-day-p-1080.webp 1080w, /assets/images/legacey-hero-day-p-1600.webp 1600w, /assets/images/legacey-hero-day.webp 1920w"
@@ -95,7 +95,7 @@ export function HeroSection() {
                       <img
                         alt="The Legacey by Ananda Homes twilight illuminated courtyard pool and G+22 towers"
                         className="img h-auto hero-img"
-                        loading="eager"
+                        loading="eager" decoding="async"
                         sizes="(max-width: 1920px) 100vw, 1920px"
                         src="/assets/images/legacey-hero-night.webp"
                         srcSet="/assets/images/legacey-hero-night-p-500.webp 500w, /assets/images/legacey-hero-night-p-800.webp 800w, /assets/images/legacey-hero-night-p-1080.webp 1080w, /assets/images/legacey-hero-night-p-1600.webp 1600w, /assets/images/legacey-hero-night.webp 1920w"

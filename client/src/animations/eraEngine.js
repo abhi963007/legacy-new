@@ -3,7 +3,6 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { SplitText } from 'gsap/SplitText';
 import { CustomEase } from 'gsap/CustomEase';
 import Lenis from 'lenis';
-import lottie from 'lottie-web';
 import Swiper from 'swiper';
 import { FreeMode, Mousewheel, Navigation } from 'swiper/modules';
 
@@ -46,6 +45,8 @@ export function initGlobalLenis() {
     easing: (e) => Math.min(1, 1.001 - Math.pow(2, -10 * e)),
     infinite: false,
   });
+  // Ignore mobile address-bar resizes (a major source of jumps on phones)
+  ScrollTrigger.config({ ignoreMobileResize: true, limitCallbacks: true });
   lenis.on('scroll', ScrollTrigger.update);
   lenisTicker = (time) => lenis.raf(1000 * time);
   gsap.ticker.add(lenisTicker);
@@ -438,24 +439,31 @@ export function mountPageAnimations() {
     const snapEls = gsap.utils.toArray('[data-snap]');
     if (!snapEls.length || !lenis) return;
     let timer = null;
+    const trySnap = () => {
+      // Wait until Lenis inertia has fully settled; never fight the user's scroll
+      if (!lenis || lenis.isScrolling || Math.abs(lenis.velocity) > 0.05) {
+        timer = setTimeout(trySnap, 160);
+        return;
+      }
+      const vh = window.innerHeight;
+      let target = null;
+      let maxRatio = 0;
+      snapEls.forEach((el) => {
+        const rect = el.getBoundingClientRect();
+        const ratio = (Math.min(rect.bottom, vh) - Math.max(rect.top, 0)) / Math.min(el.offsetHeight, vh);
+        if (ratio > 0.6 && ratio > maxRatio) {
+          maxRatio = ratio;
+          target = el;
+        }
+      });
+      // Skip the snap if the section is already (almost) aligned
+      if (target && Math.abs(target.getBoundingClientRect().top) > 4) {
+        lenis.scrollTo(target, { duration: durL, easing: gsap.parseEase('Ease') });
+      }
+    };
     const onScroll = () => {
       clearTimeout(timer);
-      timer = setTimeout(() => {
-        const vh = window.innerHeight;
-        let target = null;
-        let maxRatio = 0;
-        snapEls.forEach((el) => {
-          const rect = el.getBoundingClientRect();
-          const ratio = (Math.min(rect.bottom, vh) - Math.max(rect.top, 0)) / Math.min(el.offsetHeight, vh);
-          if (ratio > 0.5 && ratio > maxRatio) {
-            maxRatio = ratio;
-            target = el;
-          }
-        });
-        if (target && lenis) {
-          lenis.scrollTo(target, { duration: durL, easing: gsap.parseEase('Ease') });
-        }
-      }, 40);
+      timer = setTimeout(trySnap, 220);
     };
     lenis.on('scroll', onScroll);
     lenisCallbacks.push(onScroll);
@@ -502,10 +510,8 @@ export function mountPageAnimations() {
   if (/^((?!chrome|android).)*safari/i.test(navigator.userAgent)) {
     document.querySelectorAll('source[src$=".webm"]').forEach((s) => s.remove());
     document.querySelectorAll('video').forEach((v) => {
-      if (!v.closest('.hero-w') && !v.closest('.cta-w')) {
-        v.load();
-        v.play().catch(() => {});
-      }
+      if (v.closest('.hero-w') || v.closest('.cta-w')) return;
+      v.load(); // re-resolve to the mp4 source; playback is driven by ScrollTrigger
     });
   }
 
@@ -523,7 +529,25 @@ export function mountPageAnimations() {
     });
   }
   fitText();
-  window.addEventListener('resize', fitText, { signal });
+  let fitRaf = 0;
+  let lastFitW = window.innerWidth;
+  window.addEventListener('resize', () => {
+    if (window.innerWidth === lastFitW) return;
+    lastFitW = window.innerWidth;
+    cancelAnimationFrame(fitRaf);
+    fitRaf = requestAnimationFrame(fitText);
+  }, { signal });
+
+  // Lazy images change layout height after load -> refresh trigger positions once things settle
+  let imgRefreshTimer = null;
+  const queueRefresh = () => {
+    clearTimeout(imgRefreshTimer);
+    imgRefreshTimer = setTimeout(function tryRefresh() {
+      if (lenis && lenis.isScrolling) { imgRefreshTimer = setTimeout(tryRefresh, 300); return; }
+      ScrollTrigger.refresh();
+    }, 300);
+  };
+  document.addEventListener('load', (e) => { if (e.target && e.target.tagName === 'IMG') queueRefresh(); }, { capture: true, signal });
 
   // 7. Scroll reveal first-only marker
   const revealFirstEls = document.querySelectorAll('[data-reveal-first]');
@@ -1017,13 +1041,17 @@ export function mountPageAnimations() {
     if (!bar) return;
     const thumb = bar.querySelector('[data-s-bar-thumb]');
     const label = bar.querySelector('[data-s-bar-label]');
+    let lastPct = -1;
     ScrollTrigger.create({
       start: 'top top',
       end: 'bottom bottom',
       onUpdate: (self) => {
         const pct = Math.round(100 * self.progress);
         bar.style.setProperty('--progress', 100 * self.progress + '%');
-        if (label) label.textContent = String(pct).padStart(2, '0');
+        if (label && pct !== lastPct) {
+          lastPct = pct;
+          label.textContent = String(pct).padStart(2, '0');
+        }
       },
     });
     let dragging = false;
@@ -1052,15 +1080,20 @@ export function mountPageAnimations() {
     const container = wrap.querySelector('.credits_logo');
     if (!container) return;
     container.innerHTML = '';
-    const anim = lottie.loadAnimation({
-      container,
-      renderer: 'svg',
-      loop: false,
-      autoplay: false,
-      path: container.getAttribute('data-json'),
+    let anim = null;
+    // lottie-web is ~300KB: load it on demand, off the critical path
+    import('lottie-web').then(({ default: lottie }) => {
+      if (signal.aborted) return;
+      anim = lottie.loadAnimation({
+        container,
+        renderer: 'svg',
+        loop: false,
+        autoplay: false,
+        path: container.getAttribute('data-json'),
+      });
+      lottieInstances.push(anim);
+      anim.goToAndStop(0, true);
     });
-    lottieInstances.push(anim);
-    anim.goToAndStop(0, true);
     const totalFrames = 99;
     const tl = gsap.timeline({ paused: true });
     const prog = { p: 0 };
@@ -1070,7 +1103,7 @@ export function mountPageAnimations() {
       ease: 'none',
       onUpdate: () => {
         const f = Math.round(prog.p * (totalFrames - 1));
-        anim.goToAndStop(f, true);
+        if (anim) anim.goToAndStop(f, true);
       },
     });
     wrap.addEventListener('mouseenter', () => gsap.to(tl, { progress: 0.5, duration: 1 }), { signal });

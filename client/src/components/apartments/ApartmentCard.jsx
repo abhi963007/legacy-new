@@ -28,7 +28,7 @@ export function ApartmentCard({ apartment, isCurrent = false }) {
               <img
                 alt={`Residence ${apartment.id} floor plan`}
                 className="img contain"
-                loading="eager"
+                loading="lazy" decoding="async"
                 sizes="100vw"
                 src={apartment.cardImage}
                 srcSet={apartment.cardSrcset}

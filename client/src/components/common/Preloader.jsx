@@ -71,7 +71,7 @@ export function Preloader() {
           <img
             alt=""
             className="img"
-            loading="eager"
+            loading="eager" decoding="async"
             src="/assets/svg/6a2311bd477167bbc41c9c03_e22485744735d6f17214f25b6157e9b5_preloader_bg.svg"
           />
         </div>
