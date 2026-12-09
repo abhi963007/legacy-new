@@ -702,3 +702,25 @@ html,body,div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,a,abb
   .loc-w_decor {
     clip-path: polygon(var(--_special-units---offset-l) 0, calc(100% - var(--_special-units---offset-r)) 0%, 100% 101%, 0 101%);
   }
+
+
+/* Header / nav items that sit on top of flower footage turn white (see flowerAwareTheme in eraEngine.js) */
+.theme_over-flower {
+  --_colors---base-1000--primary: var(--_global-colors---base-0--100);
+  --_colors---base-1000--gray-text: var(--_global-colors---base-0--60);
+  --_colors---base-1000--line: var(--_global-colors---base-0--10);
+  --_colors---base-0--primary: var(--_global-colors---base-1000--100);
+  color: var(--_colors---base-1000--primary);
+}
+.theme_over-flower, .theme_over-flower * { transition: color .25s ease, background-color .25s ease, border-color .25s ease, fill .25s ease; }
+
+/* "Legacey" script word in the "The home you wanted / Legacey / for generations" headline */
+.loc-path-s_title_a.a2 {
+  font-size: calc(var(--_fonts---a2--size) * 1.45);
+  line-height: 1.15;
+  margin-top: calc(var(--24px) * -0.25);
+  margin-bottom: calc(var(--24px) * 1.6);
+  padding-bottom: calc(var(--24px) * 0.6);
+  position: relative;
+  z-index: 1;
+}

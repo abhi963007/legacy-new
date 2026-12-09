@@ -169,7 +169,7 @@ export function ConceptHorizontalSection() {
                             className="img h-auto"
                             data-scroll-reveal="ctn"
                             loading="lazy" decoding="async"
-                            src="/assets/svg/6a51975cc959ee1e44045b0e_loc_path_labels.svg"
+                            src="/assets/svg/legacey-loc-path-labels.svg"
                           />
                         </div>
                       </div>

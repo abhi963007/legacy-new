@@ -384,6 +384,7 @@ export function mountPageAnimations() {
   const swiperInstances = [];
   const mmInstances = [];
   const tickers = [];
+  const cleanupFns = [];
   const lenisCallbacks = [];
 
   // 1. Local Lenis
@@ -431,6 +432,65 @@ export function mountPageAnimations() {
     document.querySelectorAll('[data-bg="light"]').forEach((e) => bindTheme(e, 'theme_on-light', ['theme_on-dark', 'theme_on-color']));
     document.querySelectorAll('[data-bg="dark"]').forEach((e) => bindTheme(e, 'theme_on-dark', ['theme_on-light', 'theme_on-color']));
   }
+
+  // 2b. Header/nav colour over flowers: switch dark text to white wherever it sits on opaque flower pixels
+  (function flowerAwareTheme() {
+    const themed = Array.from(document.querySelectorAll('[data-theme]'));
+    const vids = Array.from(document.querySelectorAll('.flower video'));
+    if (!themed.length || !vids.length) return;
+    const cv = document.createElement('canvas');
+    cv.width = cv.height = 1;
+    const ctx = cv.getContext('2d', { willReadFrequently: true });
+    const alphaAt = (video, px, py) => {
+      const box = video.parentElement; // .flower (carries rotate/flip + parallax transform)
+      if (!box || video.readyState < 2 || !video.videoWidth) return 0;
+      const r = box.getBoundingClientRect();
+      if (px < r.left || px > r.right || py < r.top || py > r.bottom) return 0;
+      const m = new DOMMatrix(getComputedStyle(box).transform);
+      const det = m.a * m.d - m.b * m.c || 1;
+      const dx = px - (r.left + r.width / 2);
+      const dy = py - (r.top + r.height / 2);
+      // inverse of the linear part (rotation/flip) -> local coordinates inside the flower box
+      const lx = (m.d * dx - m.c * dy) / det + box.offsetWidth / 2;
+      const ly = (-m.b * dx + m.a * dy) / det + box.offsetHeight / 2;
+      if (lx < 0 || ly < 0 || lx > box.offsetWidth || ly > box.offsetHeight) return 0;
+      try {
+        ctx.clearRect(0, 0, 1, 1);
+        ctx.drawImage(video, (lx / box.offsetWidth) * video.videoWidth, (ly / box.offsetHeight) * video.videoHeight, 1, 1, 0, 0, 1, 1);
+        return ctx.getImageData(0, 0, 1, 1).data[3];
+      } catch { return 0; }
+    };
+    let last = 0;
+    const tick = (time) => {
+      if (time - last < 0.09) return; // ~11 checks/s is plenty and keeps scrolling cheap
+      last = time;
+      const live = vids.filter((v) => {
+        const b = v.parentElement.getBoundingClientRect();
+        return b.bottom > 0 && b.top < window.innerHeight && !v.paused;
+      });
+      themed.forEach((el) => {
+        let over = false;
+        if (live.length) {
+          const r = el.getBoundingClientRect();
+          if (r.width && r.bottom > 0 && r.top < window.innerHeight) {
+            const pts = [[.15, .2], [.5, .2], [.85, .2], [.15, .8], [.5, .8], [.85, .8], [.5, .5]];
+            let hits = 0;
+            for (const v of live) {
+              for (const [fx, fy] of pts) if (alphaAt(v, r.left + r.width * fx, r.top + r.height * fy) > 90) hits++;
+            }
+            over = hits >= 2;
+          }
+        }
+        if (over !== el._overFlower) {
+          el._overFlower = over;
+          el.classList.toggle('theme_over-flower', over);
+        }
+      });
+    };
+    gsap.ticker.add(tick);
+    tickers.push(tick);
+    cleanupFns.push(() => themed.forEach((el) => { el._overFlower = false; el.classList.remove('theme_over-flower'); }));
+  })();
 
   // 3. Snap sections
   const snapMM = gsap.matchMedia();
@@ -660,10 +720,6 @@ export function mountPageAnimations() {
       const flowerIntro = locScrollArea.querySelector('.flower.loc-intro');
       if (flowerIntro) {
         gsap.fromTo(flowerIntro, { xPercent: 0 }, { xPercent: -25, ease: 'none', scrollTrigger: { trigger: locScrollArea, start: 'top top', end: 'bottom bottom', scrub: 0.25 } });
-      }
-      const flowerPath = locScrollArea.querySelector('.flower.loc-path');
-      if (flowerPath) {
-        gsap.fromTo(flowerPath, { yPercent: 0 }, { yPercent: 25, ease: 'none', scrollTrigger: { trigger: locScrollArea, start: 'bottom bottom', end: 'bottom top', scrub: 0.25 } });
       }
     });
   }
@@ -1723,6 +1779,7 @@ export function mountPageAnimations() {
     swiperInstances.forEach((s) => { try { s.destroy(true, true); } catch {} });
     mmInstances.forEach((m) => { try { m.revert(); } catch {} });
     tickers.forEach((t) => gsap.ticker.remove(t));
+    cleanupFns.forEach((fn) => { try { fn(); } catch {} });
     lenisCallbacks.forEach((cb) => { if (lenis) lenis.off('scroll', cb); });
     ScrollTrigger.getAll().forEach((st) => st.kill());
     localLenisInstances.forEach((inst) => {
