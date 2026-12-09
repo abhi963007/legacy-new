@@ -739,11 +739,12 @@ html,body,div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,a,abb
 .interior-s_title .h1 { line-height: 0.95; white-space: nowrap; }
 .interior-s_title_a {
   margin-top: calc(var(--16px) * 0.9);
-  margin-left: calc(var(--40px) * -0.4);
+  margin-left: 0;
   padding-top: 0.2em;
-  transform: rotate(-8deg);
+  transform: none;
+  white-space: nowrap;
 }
-.interior-s_title_a .a1 { margin-top: 0; margin-bottom: 0; }
+.interior-s_title_a .a1 { margin-top: 0; margin-bottom: 0; white-space: nowrap; }
 @media (max-width: 767px) {
   .interior-s_title_a { margin-top: calc(var(--16px) * 0.6); margin-left: 0; }
 }
