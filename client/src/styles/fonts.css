@@ -1,0 +1,20 @@
+@font-face {
+  font-family: "ambroise-francois-std";
+  src: url("/assets/fonts/ambroise-francois-std.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: normal;
+}
+
+@font-face {
+  font-family: "sloop-script-three";
+  src: url("/assets/fonts/sloop-script-three.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: normal;
+}
+
+.tk-ambroise-francois-std { font-family: "ambroise-francois-std", serif; }
+.tk-sloop-script-three { font-family: "sloop-script-three", sans-serif; }
