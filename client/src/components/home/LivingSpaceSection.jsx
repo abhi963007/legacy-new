@@ -13,9 +13,7 @@ export function LivingSpaceSection() {
             <div className="grid">
               <div className="interior-s_title">
                 <h2 className="h1 a-center" data-scroll-reveal="h">
-                  Two
-                  <br />
-                  club
+                  Two club
                   <br />
                   houses
                 </h2>
