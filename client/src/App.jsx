@@ -29,6 +29,9 @@ export default function App() {
   const firstRouteRef = useRef(true);
 
   useEffect(() => {
+    // Every visit/return starts at the top so the hero plays its intro from the start
+    // (the browser's own scroll restoration landed users mid-hero with the headline hidden).
+    try { window.history.scrollRestoration = 'manual'; } catch {}
     initGlobalLenis();
     const ac = new AbortController();
 
@@ -81,7 +84,10 @@ export default function App() {
       scrollToTop();
     }
 
-    const rafId = requestAnimationFrame(mount);
+    const rafId = requestAnimationFrame(() => {
+      if (!isInitial) scrollToTop();
+      mount();
+    });
     return () => {
       cancelAnimationFrame(rafId);
       if (cleanup) cleanup();
